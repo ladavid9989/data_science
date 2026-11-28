@@ -1,10 +1,8 @@
 {
-  "status": "blocked",
-  "requests": 3,
-  "school": "north_gwinnett",
-  "error": "HTTP 403: source access stopped",
+  "status": "cooldown",
+  "requests": 0,
   "version": 1,
-  "checked_at": "2026-11-28T22:32:01.977187+00:00",
+  "checked_at": "2026-11-28T23:01:15.161367+00:00",
   "last_source_attempt_at": "2026-11-28T22:31:01.439518+00:00",
   "last_access_failure": {
     "blocked_at": "2026-11-28T22:32:01.974817+00:00",
