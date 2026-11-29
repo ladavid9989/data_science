@@ -22970,6 +22970,14 @@
       "rows": 12
     },
     {
+      "path": "snapshots/2026-11-29/johns_creek-5de3ae5386d2749a7fd96c29fe2a39f1dcdb61e733d65daf1da6721e7cb3bede.json.gz",
+      "run_id": "5de3ae5386d2749a7fd96c29fe2a39f1dcdb61e733d65daf1da6721e7cb3bede",
+      "school": "johns_creek",
+      "observed_at": "2026-11-29T16:01:17.323133+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-11-29/north_gwinnett-458d9c8fb379cb3f167023e9a87c2bee4ac04f480e0d1c401e0b73e9bc65e1a1.json.gz",
       "run_id": "458d9c8fb379cb3f167023e9a87c2bee4ac04f480e0d1c401e0b73e9bc65e1a1",
       "school": "north_gwinnett",
@@ -22987,51 +22995,53 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-11-29T15:31:03.356327+00:00",
-    "last_source_attempt_at": "2026-11-29T12:31:01.286699+00:00",
+    "checked_at": "2026-11-29T16:01:46.753264+00:00",
+    "last_source_attempt_at": "2026-11-29T16:01:16.170248+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-11-29T12:32:01.907978+00:00",
+      "blocked_at": "2026-11-29T16:01:46.747904+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/4228-Woods-Creek-Ln-Suwanee-GA-30024/112437949_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "lTjj3VDsEBePbBcyLS896ssZVW4GIJ38zkrAMpvHMzE0vEcFTHIwmA=="
+          "X-Amz-Cf-Id": "S1UxkzOVm_SRuDLIfIFyvWsmnGH9hUhxJWdJ5S1CwayWQX5-kh9xWQ=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-11-29T15:32:01.907988+00:00",
+      "retry_after": "2026-11-29T19:01:46.747915+00:00",
       "review_required": true,
-      "strikes": 24
+      "strikes": 25
     },
-    "blocked_at": "2026-11-29T12:32:01.907978+00:00",
+    "blocked_at": "2026-11-29T16:01:46.747904+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4228-Woods-Creek-Ln-Suwanee-GA-30024/112437949_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "lTjj3VDsEBePbBcyLS896ssZVW4GIJ38zkrAMpvHMzE0vEcFTHIwmA=="
+        "X-Amz-Cf-Id": "S1UxkzOVm_SRuDLIfIFyvWsmnGH9hUhxJWdJ5S1CwayWQX5-kh9xWQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-11-29T15:32:01.907988+00:00",
+    "retry_after": "2026-11-29T19:01:46.747915+00:00",
     "review_required": true,
-    "strikes": 24,
+    "strikes": 25,
     "last_success_by_school": {
-      "johns_creek": "2026-11-29T02:00:56.090913+00:00",
+      "johns_creek": "2026-11-29T16:01:17.067831+00:00",
       "north_gwinnett": "2026-11-29T12:31:32.305460+00:00",
       "chattahoochee": "2026-11-29T05:31:25.418099+00:00",
       "northview": "2026-11-29T09:01:17.334850+00:00"
