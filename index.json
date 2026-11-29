@@ -22954,6 +22954,14 @@
       "rows": 16
     },
     {
+      "path": "snapshots/2026-11-29/chattahoochee-4b522045eb376b3d2ba2b145aaaa8f8e3fbb847dca6e223cdc2ba6a7b79b6daa.json.gz",
+      "run_id": "4b522045eb376b3d2ba2b145aaaa8f8e3fbb847dca6e223cdc2ba6a7b79b6daa",
+      "school": "chattahoochee",
+      "observed_at": "2026-11-29T19:31:21.557786+00:00",
+      "quality": "source_complete",
+      "rows": 40
+    },
+    {
       "path": "snapshots/2026-11-29/chattahoochee-d586424983c00268954b8571d22388e4e4191ffc59365dd91115bd46f70f1fb6.json.gz",
       "run_id": "d586424983c00268954b8571d22388e4e4191ffc59365dd91115bd46f70f1fb6",
       "school": "chattahoochee",
@@ -22995,53 +23003,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-11-29T19:01:18.932257+00:00",
-    "last_source_attempt_at": "2026-11-29T16:01:16.170248+00:00",
+    "checked_at": "2026-11-29T19:31:50.969630+00:00",
+    "last_source_attempt_at": "2026-11-29T19:31:20.415275+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-11-29T16:01:46.747904+00:00",
+      "blocked_at": "2026-11-29T19:31:50.962898+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/150-Ocee-View-Ct-Johns-Creek-GA-30022/14653251_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "S1UxkzOVm_SRuDLIfIFyvWsmnGH9hUhxJWdJ5S1CwayWQX5-kh9xWQ=="
+          "X-Amz-Cf-Id": "-ImpVIjak3rMZ0GOGmlkJUjsrr4GGspQmc70AdDyw6sr6I3oVrhhLg=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-11-29T19:01:46.747915+00:00",
+      "retry_after": "2026-11-29T22:31:50.962924+00:00",
       "review_required": true,
-      "strikes": 25
+      "strikes": 26
     },
-    "blocked_at": "2026-11-29T16:01:46.747904+00:00",
+    "blocked_at": "2026-11-29T19:31:50.962898+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/150-Ocee-View-Ct-Johns-Creek-GA-30022/14653251_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "S1UxkzOVm_SRuDLIfIFyvWsmnGH9hUhxJWdJ5S1CwayWQX5-kh9xWQ=="
+        "X-Amz-Cf-Id": "-ImpVIjak3rMZ0GOGmlkJUjsrr4GGspQmc70AdDyw6sr6I3oVrhhLg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-11-29T19:01:46.747915+00:00",
+    "retry_after": "2026-11-29T22:31:50.962924+00:00",
     "review_required": true,
-    "strikes": 25,
+    "strikes": 26,
     "last_success_by_school": {
       "johns_creek": "2026-11-29T16:01:17.067831+00:00",
       "north_gwinnett": "2026-11-29T12:31:32.305460+00:00",
-      "chattahoochee": "2026-11-29T05:31:25.418099+00:00",
+      "chattahoochee": "2026-11-29T19:31:21.325411+00:00",
       "northview": "2026-11-29T09:01:17.334850+00:00"
     }
   }
