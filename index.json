@@ -23000,57 +23000,67 @@
       "observed_at": "2026-11-29T09:01:17.561623+00:00",
       "quality": "source_complete",
       "rows": 16
+    },
+    {
+      "path": "snapshots/2026-11-29/northview-3c06be921dfae01ed8de215771f822a31e20aaacf9c8c6c25e59ff0593d9f9e3.json.gz",
+      "run_id": "3c06be921dfae01ed8de215771f822a31e20aaacf9c8c6c25e59ff0593d9f9e3",
+      "school": "northview",
+      "observed_at": "2026-11-29T23:01:11.039877+00:00",
+      "quality": "source_complete",
+      "rows": 16
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "northview",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-11-29T22:31:10.282504+00:00",
-    "last_source_attempt_at": "2026-11-29T19:31:20.415275+00:00",
+    "checked_at": "2026-11-29T23:01:40.410595+00:00",
+    "last_source_attempt_at": "2026-11-29T23:01:09.859026+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-11-29T19:31:50.962898+00:00",
+      "blocked_at": "2026-11-29T23:01:40.405407+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/150-Ocee-View-Ct-Johns-Creek-GA-30022/14653251_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "-ImpVIjak3rMZ0GOGmlkJUjsrr4GGspQmc70AdDyw6sr6I3oVrhhLg=="
+          "X-Amz-Cf-Id": "g5Xf7YtpM987dKORqRJM6EI0IM5aAJxxQA1lV4jOks_yoJNaNXaUCQ=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-11-29T22:31:50.962924+00:00",
+      "retry_after": "2026-11-30T02:01:40.405420+00:00",
       "review_required": true,
-      "strikes": 26
+      "strikes": 27
     },
-    "blocked_at": "2026-11-29T19:31:50.962898+00:00",
+    "blocked_at": "2026-11-29T23:01:40.405407+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/150-Ocee-View-Ct-Johns-Creek-GA-30022/14653251_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "-ImpVIjak3rMZ0GOGmlkJUjsrr4GGspQmc70AdDyw6sr6I3oVrhhLg=="
+        "X-Amz-Cf-Id": "g5Xf7YtpM987dKORqRJM6EI0IM5aAJxxQA1lV4jOks_yoJNaNXaUCQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-11-29T22:31:50.962924+00:00",
+    "retry_after": "2026-11-30T02:01:40.405420+00:00",
     "review_required": true,
-    "strikes": 26,
+    "strikes": 27,
     "last_success_by_school": {
       "johns_creek": "2026-11-29T16:01:17.067831+00:00",
       "north_gwinnett": "2026-11-29T12:31:32.305460+00:00",
       "chattahoochee": "2026-11-29T19:31:21.325411+00:00",
-      "northview": "2026-11-29T09:01:17.334850+00:00"
+      "northview": "2026-11-29T23:01:10.780567+00:00"
     }
   }
 }
