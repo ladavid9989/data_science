@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-11-30T12:31:06.716534+00:00",
-  "last_source_attempt_at": "2026-11-30T09:30:59.102819+00:00",
+  "checked_at": "2026-11-30T13:01:45.763012+00:00",
+  "last_source_attempt_at": "2026-11-30T13:01:15.145651+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-11-30T09:31:29.817938+00:00",
+    "blocked_at": "2026-11-30T13:01:45.761390+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/150-Ocee-View-Ct-Johns-Creek-GA-30022/14653251_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "tAHyWqwDQbEhXbrgqsDcdvGsvXVM1aR_FDnq4cxuCHgt-z3oRVzNdg=="
+        "X-Amz-Cf-Id": "g_B0HZe5mlJtpWt75Fy-4cFz3_0U9tSc8ESgMXBPa36MJhHKjzVqRw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-11-30T12:31:29.817950+00:00",
+    "retry_after": "2026-11-30T16:01:45.761401+00:00",
     "review_required": true,
-    "strikes": 30
+    "strikes": 31
   },
-  "blocked_at": "2026-11-30T09:31:29.817938+00:00",
+  "blocked_at": "2026-11-30T13:01:45.761390+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/150-Ocee-View-Ct-Johns-Creek-GA-30022/14653251_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "tAHyWqwDQbEhXbrgqsDcdvGsvXVM1aR_FDnq4cxuCHgt-z3oRVzNdg=="
+      "X-Amz-Cf-Id": "g_B0HZe5mlJtpWt75Fy-4cFz3_0U9tSc8ESgMXBPa36MJhHKjzVqRw=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-11-30T12:31:29.817950+00:00",
+  "retry_after": "2026-11-30T16:01:45.761401+00:00",
   "review_required": true,
-  "strikes": 30
+  "strikes": 31
 }
