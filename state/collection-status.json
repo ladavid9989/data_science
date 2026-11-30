@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "johns_creek",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-11-30T19:31:07.931263+00:00",
-  "last_source_attempt_at": "2026-11-30T16:31:04.407991+00:00",
+  "checked_at": "2026-11-30T20:01:39.626426+00:00",
+  "last_source_attempt_at": "2026-11-30T20:01:09.016035+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-11-30T16:32:04.933927+00:00",
+    "blocked_at": "2026-11-30T20:01:39.622043+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4228-Woods-Creek-Ln-Suwanee-GA-30024/112437949_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "hbR3sovisTaOWNBoQBcttwXP713ejPwIncYykQBMnL8axQ2S4_Pq7w=="
+        "X-Amz-Cf-Id": "x4NLKONe31YPX8u1Ew67XnZYV901fpxb3u7xQmjJFtVFnop9eHoPfQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-11-30T19:32:04.933939+00:00",
+    "retry_after": "2026-11-30T23:01:39.622054+00:00",
     "review_required": true,
-    "strikes": 32
+    "strikes": 33
   },
-  "blocked_at": "2026-11-30T16:32:04.933927+00:00",
+  "blocked_at": "2026-11-30T20:01:39.622043+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/4228-Woods-Creek-Ln-Suwanee-GA-30024/112437949_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "hbR3sovisTaOWNBoQBcttwXP713ejPwIncYykQBMnL8axQ2S4_Pq7w=="
+      "X-Amz-Cf-Id": "x4NLKONe31YPX8u1Ew67XnZYV901fpxb3u7xQmjJFtVFnop9eHoPfQ=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-11-30T19:32:04.933939+00:00",
+  "retry_after": "2026-11-30T23:01:39.622054+00:00",
   "review_required": true,
-  "strikes": 32
+  "strikes": 33
 }
