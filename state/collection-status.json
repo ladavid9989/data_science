@@ -1,10 +1,8 @@
 {
-  "status": "blocked",
-  "requests": 2,
-  "school": "chattahoochee",
-  "error": "HTTP 403: source access stopped",
+  "status": "cooldown",
+  "requests": 0,
   "version": 1,
-  "checked_at": "2026-12-01T10:31:54.444961+00:00",
+  "checked_at": "2026-12-01T11:01:11.017233+00:00",
   "last_source_attempt_at": "2026-12-01T10:31:23.815708+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-01T10:31:54.441060+00:00",
