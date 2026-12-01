@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "chattahoochee",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-01T10:01:07.490768+00:00",
-  "last_source_attempt_at": "2026-12-01T07:01:02.402270+00:00",
+  "checked_at": "2026-12-01T10:31:54.444961+00:00",
+  "last_source_attempt_at": "2026-12-01T10:31:23.815708+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-01T07:02:02.736864+00:00",
+    "blocked_at": "2026-12-01T10:31:54.441060+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4905-Weathervane-Dr-Johns-Creek-GA-30022/14653412_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "YcZrK2RZtKivkwIWHULIvUHpfhF3NiCm06pmWjN_jy3jnmUlTyd4rw=="
+        "X-Amz-Cf-Id": "Q0E-Ebo5ZMb0w3nBUy_pgmonUZ791L5ms2wk75VZGZq1oBAPILG_2Q=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-01T10:02:02.736877+00:00",
-    "review_required": false,
-    "strikes": 1
+    "retry_after": "2026-12-01T13:31:54.441074+00:00",
+    "review_required": true,
+    "strikes": 2
   },
-  "blocked_at": "2026-12-01T07:02:02.736864+00:00",
+  "blocked_at": "2026-12-01T10:31:54.441060+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/4905-Weathervane-Dr-Johns-Creek-GA-30022/14653412_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "YcZrK2RZtKivkwIWHULIvUHpfhF3NiCm06pmWjN_jy3jnmUlTyd4rw=="
+      "X-Amz-Cf-Id": "Q0E-Ebo5ZMb0w3nBUy_pgmonUZ791L5ms2wk75VZGZq1oBAPILG_2Q=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-01T10:02:02.736877+00:00",
-  "review_required": false,
-  "strikes": 1
+  "retry_after": "2026-12-01T13:31:54.441074+00:00",
+  "review_required": true,
+  "strikes": 2
 }
