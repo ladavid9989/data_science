@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 3,
+  "school": "north_gwinnett",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-01T17:01:05.790042+00:00",
-  "last_source_attempt_at": "2026-12-01T14:01:08.849240+00:00",
+  "checked_at": "2026-12-01T17:32:08.517479+00:00",
+  "last_source_attempt_at": "2026-12-01T17:31:07.947411+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-01T14:01:39.448704+00:00",
+    "blocked_at": "2026-12-01T17:32:08.514998+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "fWCDLZJrTpF-BB38qv7_2tpbKXslAB0eqbPkWYjYJlMxAsP-2OEptw=="
+        "X-Amz-Cf-Id": "1tPAm33Qa3Rh07uqNdQ4Wnch4DLOw7V2iTbv12VyPRlFHMRKo-JLBA=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-01T17:01:39.448716+00:00",
+    "retry_after": "2026-12-01T20:32:08.515011+00:00",
     "review_required": true,
-    "strikes": 3
+    "strikes": 4
   },
-  "blocked_at": "2026-12-01T14:01:39.448704+00:00",
+  "blocked_at": "2026-12-01T17:32:08.514998+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "fWCDLZJrTpF-BB38qv7_2tpbKXslAB0eqbPkWYjYJlMxAsP-2OEptw=="
+      "X-Amz-Cf-Id": "1tPAm33Qa3Rh07uqNdQ4Wnch4DLOw7V2iTbv12VyPRlFHMRKo-JLBA=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-01T17:01:39.448716+00:00",
+  "retry_after": "2026-12-01T20:32:08.515011+00:00",
   "review_required": true,
-  "strikes": 3
+  "strikes": 4
 }
