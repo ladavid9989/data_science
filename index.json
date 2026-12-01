@@ -23074,6 +23074,14 @@
       "rows": 36
     },
     {
+      "path": "snapshots/2026-12-01/johns_creek-61c1b67f2a11155c85a7a5a7c90706b0fb151f838cbf873de1b7da05314b58f3.json.gz",
+      "run_id": "61c1b67f2a11155c85a7a5a7c90706b0fb151f838cbf873de1b7da05314b58f3",
+      "school": "johns_creek",
+      "observed_at": "2026-12-01T21:01:40.233145+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-12-01/north_gwinnett-09e093510724d7938ce8218cc18a643a1ead628e1318a8e44ad0ba428304c762.json.gz",
       "run_id": "09e093510724d7938ce8218cc18a643a1ead628e1318a8e44ad0ba428304c762",
       "school": "north_gwinnett",
@@ -23123,51 +23131,53 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 3,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-01T20:31:07.607678+00:00",
-    "last_source_attempt_at": "2026-12-01T17:31:07.947411+00:00",
+    "checked_at": "2026-12-01T21:02:09.584506+00:00",
+    "last_source_attempt_at": "2026-12-01T21:01:09.147384+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-01T17:32:08.514998+00:00",
+      "blocked_at": "2026-12-01T21:02:09.582299+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "1tPAm33Qa3Rh07uqNdQ4Wnch4DLOw7V2iTbv12VyPRlFHMRKo-JLBA=="
+          "X-Amz-Cf-Id": "sQXnPfoD1oDlpfpfmQo8kpY8n3c__BTYUBeKNWUJorVQG9QXfSa59A=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-01T20:32:08.515011+00:00",
+      "retry_after": "2026-12-02T00:02:09.582312+00:00",
       "review_required": true,
-      "strikes": 4
+      "strikes": 5
     },
-    "blocked_at": "2026-12-01T17:32:08.514998+00:00",
+    "blocked_at": "2026-12-01T21:02:09.582299+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "1tPAm33Qa3Rh07uqNdQ4Wnch4DLOw7V2iTbv12VyPRlFHMRKo-JLBA=="
+        "X-Amz-Cf-Id": "sQXnPfoD1oDlpfpfmQo8kpY8n3c__BTYUBeKNWUJorVQG9QXfSa59A=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-01T20:32:08.515011+00:00",
+    "retry_after": "2026-12-02T00:02:09.582312+00:00",
     "review_required": true,
-    "strikes": 4,
+    "strikes": 5,
     "last_success_by_school": {
-      "johns_creek": "2026-11-30T20:01:09.997430+00:00",
+      "johns_creek": "2026-12-01T21:01:39.995687+00:00",
       "north_gwinnett": "2026-12-01T17:31:38.912911+00:00",
       "chattahoochee": "2026-12-01T10:31:24.699663+00:00",
       "northview": "2026-12-01T14:01:09.827734+00:00"
