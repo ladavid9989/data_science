@@ -1,30 +1,47 @@
 {
-  "status": "checkpointed",
+  "status": "blocked",
   "requests": 3,
   "school": "north_gwinnett",
-  "error": null,
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-01T06:32:12.672632+00:00",
-  "last_source_attempt_at": "2026-12-01T06:31:11.106020+00:00",
+  "checked_at": "2026-12-01T07:02:02.738853+00:00",
+  "last_source_attempt_at": "2026-12-01T07:01:02.402270+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-01T03:01:43.785254+00:00",
+    "blocked_at": "2026-12-01T07:02:02.736864+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "6BNV2kFTSsUr6EZw98s9mwkV4WLdeAmsfR6NHxlyY5OPxlcY_NkTpw=="
+        "X-Amz-Cf-Id": "YcZrK2RZtKivkwIWHULIvUHpfhF3NiCm06pmWjN_jy3jnmUlTyd4rw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "resolved_at": "2026-12-01T06:32:12.423655+00:00",
-    "retry_after": "2026-12-01T06:01:43.785264+00:00",
+    "retry_after": "2026-12-01T10:02:02.736877+00:00",
     "review_required": false,
-    "strikes": 0
-  }
+    "strikes": 1
+  },
+  "blocked_at": "2026-12-01T07:02:02.736864+00:00",
+  "diagnostics": {
+    "base_wait_seconds": 10800,
+    "http_status": 403,
+    "request_path": "https://www.zillow.com/homedetails/365-Ruby-Forest-Pkwy-Suwanee-GA-30024/14832917_zpid/",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Server": "CloudFront",
+      "X-Amz-Cf-Id": "YcZrK2RZtKivkwIWHULIvUHpfhF3NiCm06pmWjN_jy3jnmUlTyd4rw=="
+    },
+    "response_kind": "human_verification",
+    "retry_after_header": "",
+    "server_wait_seconds": null
+  },
+  "reason": "HTTP 403: source access stopped",
+  "retry_after": "2026-12-01T10:02:02.736877+00:00",
+  "review_required": false,
+  "strikes": 1
 }
