@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-01T13:31:01.596131+00:00",
-  "last_source_attempt_at": "2026-12-01T10:31:23.815708+00:00",
+  "checked_at": "2026-12-01T14:01:39.453952+00:00",
+  "last_source_attempt_at": "2026-12-01T14:01:08.849240+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-01T10:31:54.441060+00:00",
+    "blocked_at": "2026-12-01T14:01:39.448704+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4905-Weathervane-Dr-Johns-Creek-GA-30022/14653412_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "Q0E-Ebo5ZMb0w3nBUy_pgmonUZ791L5ms2wk75VZGZq1oBAPILG_2Q=="
+        "X-Amz-Cf-Id": "fWCDLZJrTpF-BB38qv7_2tpbKXslAB0eqbPkWYjYJlMxAsP-2OEptw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-01T13:31:54.441074+00:00",
+    "retry_after": "2026-12-01T17:01:39.448716+00:00",
     "review_required": true,
-    "strikes": 2
+    "strikes": 3
   },
-  "blocked_at": "2026-12-01T10:31:54.441060+00:00",
+  "blocked_at": "2026-12-01T14:01:39.448704+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/4905-Weathervane-Dr-Johns-Creek-GA-30022/14653412_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "Q0E-Ebo5ZMb0w3nBUy_pgmonUZ791L5ms2wk75VZGZq1oBAPILG_2Q=="
+      "X-Amz-Cf-Id": "fWCDLZJrTpF-BB38qv7_2tpbKXslAB0eqbPkWYjYJlMxAsP-2OEptw=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-01T13:31:54.441074+00:00",
+  "retry_after": "2026-12-01T17:01:39.448716+00:00",
   "review_required": true,
-  "strikes": 2
+  "strikes": 3
 }
