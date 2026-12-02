@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "chattahoochee",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-02T13:31:10.289593+00:00",
-  "last_source_attempt_at": "2026-12-02T10:53:38.059861+00:00",
+  "checked_at": "2026-12-02T14:01:51.266053+00:00",
+  "last_source_attempt_at": "2026-12-02T14:01:20.645319+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-02T10:54:08.962035+00:00",
+    "blocked_at": "2026-12-02T14:01:51.262094+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4120-Pineset-Dr-Alpharetta-GA-30022/14651647_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "WCSEZA1O6wbZuPr6bdahv7VsTA4VLvbBrJP4lbZveKcDFG1bf1atug=="
+        "X-Amz-Cf-Id": "1o-yP2uFI3D4-r5tvPh0BsuIOPbVNfeVvSJHyavqcWkpMVx_UaeaWw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-02T13:54:08.962047+00:00",
+    "retry_after": "2026-12-02T17:01:51.262109+00:00",
     "review_required": true,
-    "strikes": 9
+    "strikes": 10
   },
-  "blocked_at": "2026-12-02T10:54:08.962035+00:00",
+  "blocked_at": "2026-12-02T14:01:51.262094+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/4120-Pineset-Dr-Alpharetta-GA-30022/14651647_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "WCSEZA1O6wbZuPr6bdahv7VsTA4VLvbBrJP4lbZveKcDFG1bf1atug=="
+      "X-Amz-Cf-Id": "1o-yP2uFI3D4-r5tvPh0BsuIOPbVNfeVvSJHyavqcWkpMVx_UaeaWw=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-02T13:54:08.962047+00:00",
+  "retry_after": "2026-12-02T17:01:51.262109+00:00",
   "review_required": true,
-  "strikes": 9
+  "strikes": 10
 }

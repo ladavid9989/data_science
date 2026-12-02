@@ -23138,6 +23138,14 @@
       "rows": 38
     },
     {
+      "path": "snapshots/2026-12-02/chattahoochee-4baab269ba6af4f82f4b7c4a8109e66ddabf8e8085b691f377f6d015c74ed527.json.gz",
+      "run_id": "4baab269ba6af4f82f4b7c4a8109e66ddabf8e8085b691f377f6d015c74ed527",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-02T14:01:21.847812+00:00",
+      "quality": "source_complete",
+      "rows": 37
+    },
+    {
       "path": "snapshots/2026-12-02/johns_creek-bac6d2a56c8f43332329ed0eb44a4de6e286fabec0aeffa9c2428b3f35c2547d.json.gz",
       "run_id": "bac6d2a56c8f43332329ed0eb44a4de6e286fabec0aeffa9c2428b3f35c2547d",
       "school": "johns_creek",
@@ -23163,53 +23171,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-02T13:31:10.289593+00:00",
-    "last_source_attempt_at": "2026-12-02T10:53:38.059861+00:00",
+    "checked_at": "2026-12-02T14:01:51.266053+00:00",
+    "last_source_attempt_at": "2026-12-02T14:01:20.645319+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-02T10:54:08.962035+00:00",
+      "blocked_at": "2026-12-02T14:01:51.262094+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/4120-Pineset-Dr-Alpharetta-GA-30022/14651647_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "WCSEZA1O6wbZuPr6bdahv7VsTA4VLvbBrJP4lbZveKcDFG1bf1atug=="
+          "X-Amz-Cf-Id": "1o-yP2uFI3D4-r5tvPh0BsuIOPbVNfeVvSJHyavqcWkpMVx_UaeaWw=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-02T13:54:08.962047+00:00",
+      "retry_after": "2026-12-02T17:01:51.262109+00:00",
       "review_required": true,
-      "strikes": 9
+      "strikes": 10
     },
-    "blocked_at": "2026-12-02T10:54:08.962035+00:00",
+    "blocked_at": "2026-12-02T14:01:51.262094+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4120-Pineset-Dr-Alpharetta-GA-30022/14651647_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "WCSEZA1O6wbZuPr6bdahv7VsTA4VLvbBrJP4lbZveKcDFG1bf1atug=="
+        "X-Amz-Cf-Id": "1o-yP2uFI3D4-r5tvPh0BsuIOPbVNfeVvSJHyavqcWkpMVx_UaeaWw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-02T13:54:08.962047+00:00",
+    "retry_after": "2026-12-02T17:01:51.262109+00:00",
     "review_required": true,
-    "strikes": 9,
+    "strikes": 10,
     "last_success_by_school": {
       "johns_creek": "2026-12-02T10:53:39.253932+00:00",
       "north_gwinnett": "2026-12-02T07:31:36.569540+00:00",
-      "chattahoochee": "2026-12-02T00:31:23.009523+00:00",
+      "chattahoochee": "2026-12-02T14:01:21.567979+00:00",
       "northview": "2026-12-02T04:01:03.109703+00:00"
     }
   }
