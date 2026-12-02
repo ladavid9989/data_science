@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "johns_creek",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-02T10:31:03.532392+00:00",
-  "last_source_attempt_at": "2026-12-02T07:31:05.610224+00:00",
+  "checked_at": "2026-12-02T10:54:08.976245+00:00",
+  "last_source_attempt_at": "2026-12-02T10:53:38.059861+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-02T07:32:06.152101+00:00",
+    "blocked_at": "2026-12-02T10:54:08.962035+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4120-Glasnill-Rd-Suwanee-GA-30024/338361137_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "NoGyC0K-PsxABgmUCZ7IBKNvU_LDoClhAnL_NVsBQ-2iCj4hBe37rQ=="
+        "X-Amz-Cf-Id": "WCSEZA1O6wbZuPr6bdahv7VsTA4VLvbBrJP4lbZveKcDFG1bf1atug=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-02T10:32:06.152112+00:00",
+    "retry_after": "2026-12-02T13:54:08.962047+00:00",
     "review_required": true,
-    "strikes": 8
+    "strikes": 9
   },
-  "blocked_at": "2026-12-02T07:32:06.152101+00:00",
+  "blocked_at": "2026-12-02T10:54:08.962035+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/4120-Glasnill-Rd-Suwanee-GA-30024/338361137_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "NoGyC0K-PsxABgmUCZ7IBKNvU_LDoClhAnL_NVsBQ-2iCj4hBe37rQ=="
+      "X-Amz-Cf-Id": "WCSEZA1O6wbZuPr6bdahv7VsTA4VLvbBrJP4lbZveKcDFG1bf1atug=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-02T10:32:06.152112+00:00",
+  "retry_after": "2026-12-02T13:54:08.962047+00:00",
   "review_required": true,
-  "strikes": 8
+  "strikes": 9
 }
