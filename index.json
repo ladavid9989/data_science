@@ -23162,6 +23162,14 @@
       "rows": 73
     },
     {
+      "path": "snapshots/2026-12-02/north_gwinnett-f67c7434d667896e91bc1d9e7dce3f15dbdce62d41c5d198000aa14be3789adf.json.gz",
+      "run_id": "f67c7434d667896e91bc1d9e7dce3f15dbdce62d41c5d198000aa14be3789adf",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-02T21:01:49.678735+00:00",
+      "quality": "source_complete",
+      "rows": 72
+    },
+    {
       "path": "snapshots/2026-12-02/northview-5feceffc61e2a0bdbcd0c6ef85e87fe44f60d8d74a3e18e527bc7f29258f0239.json.gz",
       "run_id": "5feceffc61e2a0bdbcd0c6ef85e87fe44f60d8d74a3e18e527bc7f29258f0239",
       "school": "northview",
@@ -23179,52 +23187,54 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-02T20:31:04.918182+00:00",
-    "last_source_attempt_at": "2026-12-02T17:31:16.146527+00:00",
+    "checked_at": "2026-12-02T21:02:19.060336+00:00",
+    "last_source_attempt_at": "2026-12-02T21:01:18.647274+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-02T17:31:46.746651+00:00",
+      "blocked_at": "2026-12-02T21:02:19.058176+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/4120-Glasnill-Rd-Suwanee-GA-30024/338361137_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "mMSnDgwFbw5bbhVt4j998oWyr6m__P3fKfI5btV79f3kOxjIPuSimQ=="
+          "X-Amz-Cf-Id": "PpwDph3ZGt0m2VugEMFJJB1L5si4By-TMOe2fzmh4rw55XhibbuWUw=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-02T20:31:46.746660+00:00",
+      "retry_after": "2026-12-03T00:02:19.058187+00:00",
       "review_required": true,
-      "strikes": 11
+      "strikes": 12
     },
-    "blocked_at": "2026-12-02T17:31:46.746651+00:00",
+    "blocked_at": "2026-12-02T21:02:19.058176+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4120-Glasnill-Rd-Suwanee-GA-30024/338361137_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "mMSnDgwFbw5bbhVt4j998oWyr6m__P3fKfI5btV79f3kOxjIPuSimQ=="
+        "X-Amz-Cf-Id": "PpwDph3ZGt0m2VugEMFJJB1L5si4By-TMOe2fzmh4rw55XhibbuWUw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-02T20:31:46.746660+00:00",
+    "retry_after": "2026-12-03T00:02:19.058187+00:00",
     "review_required": true,
-    "strikes": 11,
+    "strikes": 12,
     "last_success_by_school": {
       "johns_creek": "2026-12-02T10:53:39.253932+00:00",
-      "north_gwinnett": "2026-12-02T07:31:36.569540+00:00",
+      "north_gwinnett": "2026-12-02T21:01:49.503326+00:00",
       "chattahoochee": "2026-12-02T14:01:21.567979+00:00",
       "northview": "2026-12-02T17:31:17.332672+00:00"
     }
