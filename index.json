@@ -23200,57 +23200,67 @@
       "observed_at": "2026-12-03T00:31:03.011532+00:00",
       "quality": "source_complete",
       "rows": 12
+    },
+    {
+      "path": "snapshots/2026-12-03/northview-806b9bda82fcf895e271d99fa1db34683a16aa552a2af6be6e3635e3e2e19b76.json.gz",
+      "run_id": "806b9bda82fcf895e271d99fa1db34683a16aa552a2af6be6e3635e3e2e19b76",
+      "school": "northview",
+      "observed_at": "2026-12-03T07:31:26.305922+00:00",
+      "quality": "source_complete",
+      "rows": 17
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "northview",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-03T07:01:28.473152+00:00",
-    "last_source_attempt_at": "2026-12-03T04:01:10.413379+00:00",
+    "checked_at": "2026-12-03T07:31:55.798258+00:00",
+    "last_source_attempt_at": "2026-12-03T07:31:25.208708+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-03T04:01:41.071873+00:00",
+      "blocked_at": "2026-12-03T07:31:55.795482+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "V1o8lsT9uOduhTrM9hNeDUcxJEto84uoWqhOHBlRuglOIsh5miCVMA=="
+          "X-Amz-Cf-Id": "1CMMmW0BaYsowqbSUFS-WOCsx2u9zHkzzZpa_tg6Q9LGAAmDFVnUTw=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-03T07:01:41.071885+00:00",
+      "retry_after": "2026-12-03T10:31:55.795495+00:00",
       "review_required": true,
-      "strikes": 14
+      "strikes": 15
     },
-    "blocked_at": "2026-12-03T04:01:41.071873+00:00",
+    "blocked_at": "2026-12-03T07:31:55.795482+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "V1o8lsT9uOduhTrM9hNeDUcxJEto84uoWqhOHBlRuglOIsh5miCVMA=="
+        "X-Amz-Cf-Id": "1CMMmW0BaYsowqbSUFS-WOCsx2u9zHkzzZpa_tg6Q9LGAAmDFVnUTw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-03T07:01:41.071885+00:00",
+    "retry_after": "2026-12-03T10:31:55.795495+00:00",
     "review_required": true,
-    "strikes": 14,
+    "strikes": 15,
     "last_success_by_school": {
       "johns_creek": "2026-12-03T00:31:02.789427+00:00",
       "north_gwinnett": "2026-12-02T21:01:49.503326+00:00",
       "chattahoochee": "2026-12-03T04:01:11.459825+00:00",
-      "northview": "2026-12-02T17:31:17.332672+00:00"
+      "northview": "2026-12-03T07:31:26.048935+00:00"
     }
   }
 }
