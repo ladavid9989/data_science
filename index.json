@@ -23211,12 +23211,10 @@
     }
   ],
   "collection_status": {
-    "status": "blocked",
-    "requests": 2,
-    "school": "northview",
-    "error": "HTTP 403: source access stopped",
+    "status": "cooldown",
+    "requests": 0,
     "version": 1,
-    "checked_at": "2026-12-03T07:31:55.798258+00:00",
+    "checked_at": "2026-12-03T08:01:03.845792+00:00",
     "last_source_attempt_at": "2026-12-03T07:31:25.208708+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-03T07:31:55.795482+00:00",
