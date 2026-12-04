@@ -23267,12 +23267,10 @@
     }
   ],
   "collection_status": {
-    "status": "blocked",
-    "requests": 2,
-    "school": "chattahoochee",
-    "error": "HTTP 403: source access stopped",
+    "status": "cooldown",
+    "requests": 0,
     "version": 1,
-    "checked_at": "2026-12-04T08:01:46.579463+00:00",
+    "checked_at": "2026-12-04T08:24:08.520830+00:00",
     "last_source_attempt_at": "2026-12-04T08:01:15.995847+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-04T08:01:46.567058+00:00",
