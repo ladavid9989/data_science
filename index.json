@@ -23242,6 +23242,14 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-04/chattahoochee-d2eff45dc7d6b6df8048c951bba5aa78e6d162a4ae6162c12e6338493de43a4e.json.gz",
+      "run_id": "d2eff45dc7d6b6df8048c951bba5aa78e6d162a4ae6162c12e6338493de43a4e",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-04T08:01:17.143128+00:00",
+      "quality": "source_complete",
+      "rows": 38
+    },
+    {
       "path": "snapshots/2026-12-04/johns_creek-6fdbec0f25c9b149e111331e9ea651340cc36146cbb2f2176456e1ca780b25fb.json.gz",
       "run_id": "6fdbec0f25c9b149e111331e9ea651340cc36146cbb2f2176456e1ca780b25fb",
       "school": "johns_creek",
@@ -23259,53 +23267,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-04T07:31:12.935568+00:00",
-    "last_source_attempt_at": "2026-12-04T04:31:02.885916+00:00",
+    "checked_at": "2026-12-04T08:01:46.579463+00:00",
+    "last_source_attempt_at": "2026-12-04T08:01:15.995847+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-04T04:31:33.410958+00:00",
+      "blocked_at": "2026-12-04T08:01:46.567058+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "mIfP8iYRBcGnD3ijEWnMzThAXYlNaxrTRkcJPxgRGmRG77-gfzTljQ=="
+          "X-Amz-Cf-Id": "m5MM4ETg4mLz5sByCAbtAx7X_LndAK6hcNLEJT2O9Z2KJDPuph2nKQ=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-04T07:31:33.410969+00:00",
+      "retry_after": "2026-12-04T11:01:46.567070+00:00",
       "review_required": true,
-      "strikes": 21
+      "strikes": 22
     },
-    "blocked_at": "2026-12-04T04:31:33.410958+00:00",
+    "blocked_at": "2026-12-04T08:01:46.567058+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "mIfP8iYRBcGnD3ijEWnMzThAXYlNaxrTRkcJPxgRGmRG77-gfzTljQ=="
+        "X-Amz-Cf-Id": "m5MM4ETg4mLz5sByCAbtAx7X_LndAK6hcNLEJT2O9Z2KJDPuph2nKQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-04T07:31:33.410969+00:00",
+    "retry_after": "2026-12-04T11:01:46.567070+00:00",
     "review_required": true,
-    "strikes": 21,
+    "strikes": 22,
     "last_success_by_school": {
       "johns_creek": "2026-12-04T04:31:03.671164+00:00",
       "north_gwinnett": "2026-12-04T01:02:04.532052+00:00",
-      "chattahoochee": "2026-12-03T18:01:13.025432+00:00",
+      "chattahoochee": "2026-12-04T08:01:16.911428+00:00",
       "northview": "2026-12-03T21:31:04.508517+00:00"
     }
   }
