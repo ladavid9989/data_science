@@ -23266,6 +23266,14 @@
       "rows": 76
     },
     {
+      "path": "snapshots/2026-12-04/north_gwinnett-55b9de0c5fe7d2ebbe282556f0aab23a0aaade86d1890d321ec3b905096f7e3b.json.gz",
+      "run_id": "55b9de0c5fe7d2ebbe282556f0aab23a0aaade86d1890d321ec3b905096f7e3b",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-04T15:01:49.862154+00:00",
+      "quality": "source_complete",
+      "rows": 76
+    },
+    {
       "path": "snapshots/2026-12-04/northview-6e7f3ab83ca91b652d5dd0c6f4fcc0fa5387e5e1e857508fc229a2429313bb08.json.gz",
       "run_id": "6e7f3ab83ca91b652d5dd0c6f4fcc0fa5387e5e1e857508fc229a2429313bb08",
       "school": "northview",
@@ -23275,52 +23283,54 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-04T14:30:56.377727+00:00",
-    "last_source_attempt_at": "2026-12-04T11:31:05.291306+00:00",
+    "checked_at": "2026-12-04T15:02:19.265383+00:00",
+    "last_source_attempt_at": "2026-12-04T15:01:18.601406+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-04T11:31:35.902033+00:00",
+      "blocked_at": "2026-12-04T15:02:19.262852+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "oGWm00XI_iEV5bJhZZTWYfnzq7Y72zkkPuXl-DB0uusfrWT7aKajTQ=="
+          "X-Amz-Cf-Id": "pbUqPKKyzUkk5HitdiqDokYy0gYC_8K5j6a3gzttrX1ZOBhoXIdgiA=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-04T14:31:35.902045+00:00",
+      "retry_after": "2026-12-04T18:02:19.262862+00:00",
       "review_required": true,
-      "strikes": 23
+      "strikes": 24
     },
-    "blocked_at": "2026-12-04T11:31:35.902033+00:00",
+    "blocked_at": "2026-12-04T15:02:19.262852+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "oGWm00XI_iEV5bJhZZTWYfnzq7Y72zkkPuXl-DB0uusfrWT7aKajTQ=="
+        "X-Amz-Cf-Id": "pbUqPKKyzUkk5HitdiqDokYy0gYC_8K5j6a3gzttrX1ZOBhoXIdgiA=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-04T14:31:35.902045+00:00",
+    "retry_after": "2026-12-04T18:02:19.262862+00:00",
     "review_required": true,
-    "strikes": 23,
+    "strikes": 24,
     "last_success_by_school": {
       "johns_creek": "2026-12-04T04:31:03.671164+00:00",
-      "north_gwinnett": "2026-12-04T01:02:04.532052+00:00",
+      "north_gwinnett": "2026-12-04T15:01:49.579855+00:00",
       "chattahoochee": "2026-12-04T08:01:16.911428+00:00",
       "northview": "2026-12-04T11:31:06.207739+00:00"
     }
