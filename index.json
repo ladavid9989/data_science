@@ -23242,6 +23242,14 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-04/chattahoochee-9ac8df27819f360e9257ed6b709723cebe6c3bb9bf26e590af526d0665916f56.json.gz",
+      "run_id": "9ac8df27819f360e9257ed6b709723cebe6c3bb9bf26e590af526d0665916f56",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-04T22:01:06.414348+00:00",
+      "quality": "source_complete",
+      "rows": 37
+    },
+    {
       "path": "snapshots/2026-12-04/chattahoochee-d2eff45dc7d6b6df8048c951bba5aa78e6d162a4ae6162c12e6338493de43a4e.json.gz",
       "run_id": "d2eff45dc7d6b6df8048c951bba5aa78e6d162a4ae6162c12e6338493de43a4e",
       "school": "chattahoochee",
@@ -23291,53 +23299,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-04T21:31:01.536372+00:00",
-    "last_source_attempt_at": "2026-12-04T18:31:04.749039+00:00",
+    "checked_at": "2026-12-04T22:01:35.759337+00:00",
+    "last_source_attempt_at": "2026-12-04T22:01:05.171921+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-04T18:31:35.368090+00:00",
+      "blocked_at": "2026-12-04T22:01:35.746857+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/445-Carriage-Ct-Johns-Creek-GA-30022/14655632_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "kvrZfIXzYoQykZxwRB9xygUItJYVA6R0_ou_GNGjUR9Uza-AvvldRA=="
+          "X-Amz-Cf-Id": "K0HUWFVon7LzqAv7jLqHg8Zb0wgLFFie5G2kX07SuD8celPTGBiYUQ=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-04T21:31:35.368100+00:00",
+      "retry_after": "2026-12-05T01:01:35.746868+00:00",
       "review_required": true,
-      "strikes": 25
+      "strikes": 26
     },
-    "blocked_at": "2026-12-04T18:31:35.368090+00:00",
+    "blocked_at": "2026-12-04T22:01:35.746857+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/445-Carriage-Ct-Johns-Creek-GA-30022/14655632_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "kvrZfIXzYoQykZxwRB9xygUItJYVA6R0_ou_GNGjUR9Uza-AvvldRA=="
+        "X-Amz-Cf-Id": "K0HUWFVon7LzqAv7jLqHg8Zb0wgLFFie5G2kX07SuD8celPTGBiYUQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-04T21:31:35.368100+00:00",
+    "retry_after": "2026-12-05T01:01:35.746868+00:00",
     "review_required": true,
-    "strikes": 25,
+    "strikes": 26,
     "last_success_by_school": {
       "johns_creek": "2026-12-04T18:31:05.743275+00:00",
       "north_gwinnett": "2026-12-04T15:01:49.579855+00:00",
-      "chattahoochee": "2026-12-04T08:01:16.911428+00:00",
+      "chattahoochee": "2026-12-04T22:01:06.186870+00:00",
       "northview": "2026-12-04T11:31:06.207739+00:00"
     }
   }

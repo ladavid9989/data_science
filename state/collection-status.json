@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "chattahoochee",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-04T21:31:01.536372+00:00",
-  "last_source_attempt_at": "2026-12-04T18:31:04.749039+00:00",
+  "checked_at": "2026-12-04T22:01:35.759337+00:00",
+  "last_source_attempt_at": "2026-12-04T22:01:05.171921+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-04T18:31:35.368090+00:00",
+    "blocked_at": "2026-12-04T22:01:35.746857+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/445-Carriage-Ct-Johns-Creek-GA-30022/14655632_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "kvrZfIXzYoQykZxwRB9xygUItJYVA6R0_ou_GNGjUR9Uza-AvvldRA=="
+        "X-Amz-Cf-Id": "K0HUWFVon7LzqAv7jLqHg8Zb0wgLFFie5G2kX07SuD8celPTGBiYUQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-04T21:31:35.368100+00:00",
+    "retry_after": "2026-12-05T01:01:35.746868+00:00",
     "review_required": true,
-    "strikes": 25
+    "strikes": 26
   },
-  "blocked_at": "2026-12-04T18:31:35.368090+00:00",
+  "blocked_at": "2026-12-04T22:01:35.746857+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/445-Carriage-Ct-Johns-Creek-GA-30022/14655632_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "kvrZfIXzYoQykZxwRB9xygUItJYVA6R0_ou_GNGjUR9Uza-AvvldRA=="
+      "X-Amz-Cf-Id": "K0HUWFVon7LzqAv7jLqHg8Zb0wgLFFie5G2kX07SuD8celPTGBiYUQ=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-04T21:31:35.368100+00:00",
+  "retry_after": "2026-12-05T01:01:35.746868+00:00",
   "review_required": true,
-  "strikes": 25
+  "strikes": 26
 }
