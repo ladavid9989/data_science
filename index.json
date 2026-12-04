@@ -23251,12 +23251,10 @@
     }
   ],
   "collection_status": {
-    "status": "blocked",
-    "requests": 3,
-    "school": "north_gwinnett",
-    "error": "HTTP 403: source access stopped",
+    "status": "cooldown",
+    "requests": 0,
     "version": 1,
-    "checked_at": "2026-12-04T01:02:34.105296+00:00",
+    "checked_at": "2026-12-04T01:31:11.051997+00:00",
     "last_source_attempt_at": "2026-12-04T01:01:33.571763+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-04T01:02:34.103214+00:00",
