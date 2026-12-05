@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "johns_creek",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-05T22:01:18.728394+00:00",
-  "last_source_attempt_at": "2026-12-05T19:01:07.134840+00:00",
+  "checked_at": "2026-12-05T22:31:31.557464+00:00",
+  "last_source_attempt_at": "2026-12-05T22:31:01.021117+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-05T19:02:07.948105+00:00",
+    "blocked_at": "2026-12-05T22:31:31.542041+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "diSTvIEE-3-simVMrYGAcFwQKoe2mo0kHO3Gp-eSt3bWdFKjalKc4w=="
+        "X-Amz-Cf-Id": "AOJCb_Ne-pRRfeNaj-Fx_21ID_DhNQeHyJ8t8E02hKoGs7lr-muegw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-05T22:02:07.948118+00:00",
+    "retry_after": "2026-12-06T01:31:31.542052+00:00",
     "review_required": true,
-    "strikes": 32
+    "strikes": 33
   },
-  "blocked_at": "2026-12-05T19:02:07.948105+00:00",
+  "blocked_at": "2026-12-05T22:31:31.542041+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "diSTvIEE-3-simVMrYGAcFwQKoe2mo0kHO3Gp-eSt3bWdFKjalKc4w=="
+      "X-Amz-Cf-Id": "AOJCb_Ne-pRRfeNaj-Fx_21ID_DhNQeHyJ8t8E02hKoGs7lr-muegw=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-05T22:02:07.948118+00:00",
+  "retry_after": "2026-12-06T01:31:31.542052+00:00",
   "review_required": true,
-  "strikes": 32
+  "strikes": 33
 }
