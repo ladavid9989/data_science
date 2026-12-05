@@ -23298,6 +23298,14 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-05/johns_creek-933ed46c8d7498f23ee3130dca0947f4946f1d338eb8bd39b2eed77caff8fbaa.json.gz",
+      "run_id": "933ed46c8d7498f23ee3130dca0947f4946f1d338eb8bd39b2eed77caff8fbaa",
+      "school": "johns_creek",
+      "observed_at": "2026-12-05T08:31:01.933742+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-12-05/north_gwinnett-f39a58a7d4bec003fe39f5a5f3e38ac8ad5c0e4562c157c1b0144e54f5da1a41.json.gz",
       "run_id": "f39a58a7d4bec003fe39f5a5f3e38ac8ad5c0e4562c157c1b0144e54f5da1a41",
       "school": "north_gwinnett",
@@ -23315,51 +23323,53 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-05T08:01:04.197597+00:00",
-    "last_source_attempt_at": "2026-12-05T05:01:05.756192+00:00",
+    "checked_at": "2026-12-05T08:31:31.310174+00:00",
+    "last_source_attempt_at": "2026-12-05T08:31:00.747496+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-05T05:02:06.408472+00:00",
+      "blocked_at": "2026-12-05T08:31:31.304573+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "rgjxnJVWaAvZHfAA4RDQUa9Dz78hhAtRCOP1i_tLYdfXoOogBDRshg=="
+          "X-Amz-Cf-Id": "QuJqhrXfrUVd1dc2RZSWKSsuxqa_210fw_RXOSC6co9xPOXSptt9rw=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-05T08:02:06.408485+00:00",
+      "retry_after": "2026-12-05T11:31:31.304583+00:00",
       "review_required": true,
-      "strikes": 28
+      "strikes": 29
     },
-    "blocked_at": "2026-12-05T05:02:06.408472+00:00",
+    "blocked_at": "2026-12-05T08:31:31.304573+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "rgjxnJVWaAvZHfAA4RDQUa9Dz78hhAtRCOP1i_tLYdfXoOogBDRshg=="
+        "X-Amz-Cf-Id": "QuJqhrXfrUVd1dc2RZSWKSsuxqa_210fw_RXOSC6co9xPOXSptt9rw=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-05T08:02:06.408485+00:00",
+    "retry_after": "2026-12-05T11:31:31.304583+00:00",
     "review_required": true,
-    "strikes": 28,
+    "strikes": 29,
     "last_success_by_school": {
-      "johns_creek": "2026-12-04T18:31:05.743275+00:00",
+      "johns_creek": "2026-12-05T08:31:01.674771+00:00",
       "north_gwinnett": "2026-12-05T05:01:36.810106+00:00",
       "chattahoochee": "2026-12-04T22:01:06.186870+00:00",
       "northview": "2026-12-05T01:31:03.367192+00:00"
