@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-05T01:01:06.090376+00:00",
-  "last_source_attempt_at": "2026-12-04T22:01:05.171921+00:00",
+  "checked_at": "2026-12-05T01:31:32.894143+00:00",
+  "last_source_attempt_at": "2026-12-05T01:31:02.278574+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-04T22:01:35.746857+00:00",
+    "blocked_at": "2026-12-05T01:31:32.889005+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/445-Carriage-Ct-Johns-Creek-GA-30022/14655632_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "K0HUWFVon7LzqAv7jLqHg8Zb0wgLFFie5G2kX07SuD8celPTGBiYUQ=="
+        "X-Amz-Cf-Id": "hOOBGtS41mCVSQQWwjnQ4G-r7cJqBoU7DKgh99IleQeIVmPlHohUoQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-05T01:01:35.746868+00:00",
+    "retry_after": "2026-12-05T04:31:32.889017+00:00",
     "review_required": true,
-    "strikes": 26
+    "strikes": 27
   },
-  "blocked_at": "2026-12-04T22:01:35.746857+00:00",
+  "blocked_at": "2026-12-05T01:31:32.889005+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/445-Carriage-Ct-Johns-Creek-GA-30022/14655632_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "K0HUWFVon7LzqAv7jLqHg8Zb0wgLFFie5G2kX07SuD8celPTGBiYUQ=="
+      "X-Amz-Cf-Id": "hOOBGtS41mCVSQQWwjnQ4G-r7cJqBoU7DKgh99IleQeIVmPlHohUoQ=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-05T01:01:35.746868+00:00",
+  "retry_after": "2026-12-05T04:31:32.889017+00:00",
   "review_required": true,
-  "strikes": 26
+  "strikes": 27
 }
