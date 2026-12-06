@@ -23354,6 +23354,14 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-06/chattahoochee-3464948c1d836f8c15b4d80db448fef2d298c09923b24a2203e070f00296e108.json.gz",
+      "run_id": "3464948c1d836f8c15b4d80db448fef2d298c09923b24a2203e070f00296e108",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-06T16:01:01.138096+00:00",
+      "quality": "source_complete",
+      "rows": 36
+    },
+    {
       "path": "snapshots/2026-12-06/chattahoochee-706870034883f992a4b569ba4930326a04a8d23897efc71aaedbddf0c45a900a.json.gz",
       "run_id": "706870034883f992a4b569ba4930326a04a8d23897efc71aaedbddf0c45a900a",
       "school": "chattahoochee",
@@ -23387,53 +23395,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-06T15:31:04.724708+00:00",
-    "last_source_attempt_at": "2026-12-06T12:31:02.185841+00:00",
+    "checked_at": "2026-12-06T16:01:30.481035+00:00",
+    "last_source_attempt_at": "2026-12-06T16:00:59.871094+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-06T12:31:32.772668+00:00",
+      "blocked_at": "2026-12-06T16:01:30.477325+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "AcoiAye1uhoUN_p36Il8EtPRUoFIANRw9EVJoaZHRhwqDe6NE76YXQ=="
+          "X-Amz-Cf-Id": "Npye9iBlLL1yh0SyCTMOWUN7O0uDd5ZJ4ScS1OJuB4nd--EacQE-KA=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-06T15:31:32.772681+00:00",
+      "retry_after": "2026-12-06T19:01:30.477337+00:00",
       "review_required": true,
-      "strikes": 37
+      "strikes": 38
     },
-    "blocked_at": "2026-12-06T12:31:32.772668+00:00",
+    "blocked_at": "2026-12-06T16:01:30.477325+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/485-Weatherend-Ct-Johns-Creek-GA-30022/14679358_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "AcoiAye1uhoUN_p36Il8EtPRUoFIANRw9EVJoaZHRhwqDe6NE76YXQ=="
+        "X-Amz-Cf-Id": "Npye9iBlLL1yh0SyCTMOWUN7O0uDd5ZJ4ScS1OJuB4nd--EacQE-KA=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-06T15:31:32.772681+00:00",
+    "retry_after": "2026-12-06T19:01:30.477337+00:00",
     "review_required": true,
-    "strikes": 37,
+    "strikes": 38,
     "last_success_by_school": {
       "johns_creek": "2026-12-06T12:31:03.136860+00:00",
       "north_gwinnett": "2026-12-06T09:01:30.970645+00:00",
-      "chattahoochee": "2026-12-06T02:01:04.536901+00:00",
+      "chattahoochee": "2026-12-06T16:01:00.860139+00:00",
       "northview": "2026-12-06T05:31:01.203421+00:00"
     }
   }
