@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-06T05:01:00.804712+00:00",
-  "last_source_attempt_at": "2026-12-06T02:01:03.418594+00:00",
+  "checked_at": "2026-12-06T05:31:30.917869+00:00",
+  "last_source_attempt_at": "2026-12-06T05:31:00.319193+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-06T02:01:34.093433+00:00",
+    "blocked_at": "2026-12-06T05:31:30.904217+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "xuSEUGKLdATDmp_vH5kHlOrTL0yKGAyXxGyYRKXXKs7DngMsq8MQPw=="
+        "X-Amz-Cf-Id": "o8G7Dp9opMvc6nGJx3giFl4W_WkNs2ndV5LIaN_j3pg8Pn1pd-9Lfg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-06T05:01:34.093446+00:00",
+    "retry_after": "2026-12-06T08:31:30.904229+00:00",
     "review_required": true,
-    "strikes": 34
+    "strikes": 35
   },
-  "blocked_at": "2026-12-06T02:01:34.093433+00:00",
+  "blocked_at": "2026-12-06T05:31:30.904217+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "xuSEUGKLdATDmp_vH5kHlOrTL0yKGAyXxGyYRKXXKs7DngMsq8MQPw=="
+      "X-Amz-Cf-Id": "o8G7Dp9opMvc6nGJx3giFl4W_WkNs2ndV5LIaN_j3pg8Pn1pd-9Lfg=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-06T05:01:34.093446+00:00",
+  "retry_after": "2026-12-06T08:31:30.904229+00:00",
   "review_required": true,
-  "strikes": 34
+  "strikes": 35
 }
