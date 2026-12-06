@@ -23392,57 +23392,67 @@
       "observed_at": "2026-12-06T05:31:01.433989+00:00",
       "quality": "source_complete",
       "rows": 17
+    },
+    {
+      "path": "snapshots/2026-12-06/northview-9fe8e6d925a141694d32e1cd7e65e4536a81108416234356846ad3a77de46a3f.json.gz",
+      "run_id": "9fe8e6d925a141694d32e1cd7e65e4536a81108416234356846ad3a77de46a3f",
+      "school": "northview",
+      "observed_at": "2026-12-06T19:30:52.217885+00:00",
+      "quality": "source_complete",
+      "rows": 17
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "northview",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-06T19:01:05.839609+00:00",
-    "last_source_attempt_at": "2026-12-06T16:00:59.871094+00:00",
+    "checked_at": "2026-12-06T19:31:21.689334+00:00",
+    "last_source_attempt_at": "2026-12-06T19:30:51.228737+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-06T16:01:30.477325+00:00",
+      "blocked_at": "2026-12-06T19:31:21.680116+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "Npye9iBlLL1yh0SyCTMOWUN7O0uDd5ZJ4ScS1OJuB4nd--EacQE-KA=="
+          "X-Amz-Cf-Id": "CN_UDQ5BfdQ2tRvUIJzWLCVSX6Kq0PV3tOvqkAW6rT4U_NJktz3Y7Q=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-06T19:01:30.477337+00:00",
+      "retry_after": "2026-12-06T22:31:21.680125+00:00",
       "review_required": true,
-      "strikes": 38
+      "strikes": 39
     },
-    "blocked_at": "2026-12-06T16:01:30.477325+00:00",
+    "blocked_at": "2026-12-06T19:31:21.680116+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "Npye9iBlLL1yh0SyCTMOWUN7O0uDd5ZJ4ScS1OJuB4nd--EacQE-KA=="
+        "X-Amz-Cf-Id": "CN_UDQ5BfdQ2tRvUIJzWLCVSX6Kq0PV3tOvqkAW6rT4U_NJktz3Y7Q=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-06T19:01:30.477337+00:00",
+    "retry_after": "2026-12-06T22:31:21.680125+00:00",
     "review_required": true,
-    "strikes": 38,
+    "strikes": 39,
     "last_success_by_school": {
       "johns_creek": "2026-12-06T12:31:03.136860+00:00",
       "north_gwinnett": "2026-12-06T09:01:30.970645+00:00",
       "chattahoochee": "2026-12-06T16:01:00.860139+00:00",
-      "northview": "2026-12-06T05:31:01.203421+00:00"
+      "northview": "2026-12-06T19:30:51.978839+00:00"
     }
   }
 }
