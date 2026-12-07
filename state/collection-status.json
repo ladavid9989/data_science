@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-07T22:31:14.046509+00:00",
-  "last_source_attempt_at": "2026-12-07T19:34:49.684279+00:00",
+  "checked_at": "2026-12-07T23:01:36.178402+00:00",
+  "last_source_attempt_at": "2026-12-07T23:01:05.564596+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-07T19:35:20.218369+00:00",
+    "blocked_at": "2026-12-07T23:01:36.174592+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "cfvZoE0W4VwrDfsQZ9z61SHjUeQSDn1R7FeWdmv1-TDhQMYNRPg2-A=="
+        "X-Amz-Cf-Id": "qK4KVlfwOVCYNGpxwopQd3WYGffPdwwV6UHHIb7k6r-lC-0uKbbYBg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-07T22:35:20.218380+00:00",
+    "retry_after": "2026-12-08T02:01:36.174603+00:00",
     "review_required": true,
-    "strikes": 46
+    "strikes": 47
   },
-  "blocked_at": "2026-12-07T19:35:20.218369+00:00",
+  "blocked_at": "2026-12-07T23:01:36.174592+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/11020-Mortons-Xing-Johns-Creek-GA-30022/14655192_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "cfvZoE0W4VwrDfsQZ9z61SHjUeQSDn1R7FeWdmv1-TDhQMYNRPg2-A=="
+      "X-Amz-Cf-Id": "qK4KVlfwOVCYNGpxwopQd3WYGffPdwwV6UHHIb7k6r-lC-0uKbbYBg=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-07T22:35:20.218380+00:00",
+  "retry_after": "2026-12-08T02:01:36.174603+00:00",
   "review_required": true,
-  "strikes": 46
+  "strikes": 47
 }
