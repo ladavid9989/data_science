@@ -23464,55 +23464,65 @@
       "observed_at": "2026-12-07T23:01:06.833384+00:00",
       "quality": "source_complete",
       "rows": 16
+    },
+    {
+      "path": "snapshots/2026-12-08/north_gwinnett-3954d80b14126a2731f43b6def6d6fbe9883cf3c37ed21c398923045aa85cc1c.json.gz",
+      "run_id": "3954d80b14126a2731f43b6def6d6fbe9883cf3c37ed21c398923045aa85cc1c",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-08T02:31:31.022505+00:00",
+      "quality": "source_complete",
+      "rows": 79
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-08T02:01:04.258667+00:00",
-    "last_source_attempt_at": "2026-12-07T23:01:05.564596+00:00",
+    "checked_at": "2026-12-08T02:32:00.349147+00:00",
+    "last_source_attempt_at": "2026-12-08T02:30:59.667873+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-07T23:01:36.174592+00:00",
+      "blocked_at": "2026-12-08T02:32:00.346351+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "qK4KVlfwOVCYNGpxwopQd3WYGffPdwwV6UHHIb7k6r-lC-0uKbbYBg=="
+          "X-Amz-Cf-Id": "i1QiPu3k8McTqaVzvw4AFqBv-tsmax7_eMMY4NRS4EhhHCeu8dPk3g=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-08T02:01:36.174603+00:00",
+      "retry_after": "2026-12-08T05:32:00.346365+00:00",
       "review_required": true,
-      "strikes": 47
+      "strikes": 48
     },
-    "blocked_at": "2026-12-07T23:01:36.174592+00:00",
+    "blocked_at": "2026-12-08T02:32:00.346351+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "qK4KVlfwOVCYNGpxwopQd3WYGffPdwwV6UHHIb7k6r-lC-0uKbbYBg=="
+        "X-Amz-Cf-Id": "i1QiPu3k8McTqaVzvw4AFqBv-tsmax7_eMMY4NRS4EhhHCeu8dPk3g=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-08T02:01:36.174603+00:00",
+    "retry_after": "2026-12-08T05:32:00.346365+00:00",
     "review_required": true,
-    "strikes": 47,
+    "strikes": 48,
     "last_success_by_school": {
       "johns_creek": "2026-12-07T16:31:18.448112+00:00",
-      "north_gwinnett": "2026-12-07T13:01:37.020814+00:00",
+      "north_gwinnett": "2026-12-08T02:31:30.683180+00:00",
       "chattahoochee": "2026-12-07T19:34:50.490290+00:00",
       "northview": "2026-12-07T23:01:06.557552+00:00"
     }
