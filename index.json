@@ -23496,42 +23496,67 @@
       "observed_at": "2026-12-08T02:31:31.022505+00:00",
       "quality": "source_complete",
       "rows": 79
+    },
+    {
+      "path": "snapshots/2026-12-08/northview-223aceba458fef6684c4b1835a9f31e4a4fcaeed387dc1a1f2901cd271e1ffbb.json.gz",
+      "run_id": "223aceba458fef6684c4b1835a9f31e4a4fcaeed387dc1a1f2901cd271e1ffbb",
+      "school": "northview",
+      "observed_at": "2026-12-08T10:01:38.427957+00:00",
+      "quality": "source_complete",
+      "rows": 16
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 3,
-    "school": "chattahoochee",
-    "error": null,
+    "status": "blocked",
+    "requests": 2,
+    "school": "northview",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-08T09:32:11.548055+00:00",
-    "last_source_attempt_at": "2026-12-08T09:31:09.513515+00:00",
+    "checked_at": "2026-12-08T10:02:07.871042+00:00",
+    "last_source_attempt_at": "2026-12-08T10:01:37.140479+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-08T06:01:45.842912+00:00",
+      "blocked_at": "2026-12-08T10:02:07.731533+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "CS_kd3Gk9QtxOrKrUCB8zve-awrqHqSka1kgJmw9Xz99ZHXwAN5iBA=="
+          "X-Amz-Cf-Id": "4WHJf8Mpv8t0v1q5Ak8wLUBJVLL8hjK9pqChxkC04NO2JvUte5aSrg=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "resolved_at": "2026-12-08T09:32:11.019284+00:00",
-      "retry_after": "2026-12-08T09:01:45.842924+00:00",
+      "retry_after": "2026-12-08T13:02:07.731544+00:00",
       "review_required": false,
-      "strikes": 0
+      "strikes": 1
     },
+    "blocked_at": "2026-12-08T10:02:07.731533+00:00",
+    "diagnostics": {
+      "base_wait_seconds": 10800,
+      "http_status": 403,
+      "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
+      "response_headers": {
+        "Content-Type": "text/html",
+        "Server": "CloudFront",
+        "X-Amz-Cf-Id": "4WHJf8Mpv8t0v1q5Ak8wLUBJVLL8hjK9pqChxkC04NO2JvUte5aSrg=="
+      },
+      "response_kind": "human_verification",
+      "retry_after_header": "",
+      "server_wait_seconds": null
+    },
+    "reason": "HTTP 403: source access stopped",
+    "retry_after": "2026-12-08T13:02:07.731544+00:00",
+    "review_required": false,
+    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-08T06:01:16.870343+00:00",
       "north_gwinnett": "2026-12-08T02:31:30.683180+00:00",
       "chattahoochee": "2026-12-08T09:31:10.633489+00:00",
-      "northview": "2026-12-07T23:01:06.557552+00:00"
+      "northview": "2026-12-08T10:01:38.081320+00:00"
     }
   }
 }
