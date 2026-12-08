@@ -23466,6 +23466,22 @@
       "rows": 16
     },
     {
+      "path": "snapshots/2026-12-08/chattahoochee-231a861b2b4ad716574532d67c48da5cfd402355f7c6371420c11d9441613426.json.gz",
+      "run_id": "231a861b2b4ad716574532d67c48da5cfd402355f7c6371420c11d9441613426",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-08T09:31:10.989554+00:00",
+      "quality": "source_complete",
+      "rows": 37
+    },
+    {
+      "path": "snapshots/2026-12-08/chattahoochee-3c3ce3c3de07bcde370ea91802216a55048651bc1b092ecb55081426ee03a0fd.json.gz",
+      "run_id": "3c3ce3c3de07bcde370ea91802216a55048651bc1b092ecb55081426ee03a0fd",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-08T09:32:11.193156+00:00",
+      "quality": "source_complete",
+      "rows": 39
+    },
+    {
       "path": "snapshots/2026-12-08/johns_creek-fe722c5b9eb7b0a9f6c42fb3fae0d135ff09848811162f39690e1e4ff18441af.json.gz",
       "run_id": "fe722c5b9eb7b0a9f6c42fb3fae0d135ff09848811162f39690e1e4ff18441af",
       "school": "johns_creek",
@@ -23483,11 +23499,13 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "complete",
+    "requests": 3,
+    "school": "chattahoochee",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-08T09:01:04.408927+00:00",
-    "last_source_attempt_at": "2026-12-08T06:01:15.025215+00:00",
+    "checked_at": "2026-12-08T09:32:11.548055+00:00",
+    "last_source_attempt_at": "2026-12-08T09:31:09.513515+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-08T06:01:45.842912+00:00",
       "diagnostics": {
@@ -23504,32 +23522,15 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-08T09:32:11.019284+00:00",
       "retry_after": "2026-12-08T09:01:45.842924+00:00",
-      "review_required": true,
-      "strikes": 49
+      "review_required": false,
+      "strikes": 0
     },
-    "blocked_at": "2026-12-08T06:01:45.842912+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "CS_kd3Gk9QtxOrKrUCB8zve-awrqHqSka1kgJmw9Xz99ZHXwAN5iBA=="
-      },
-      "response_kind": "human_verification",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-08T09:01:45.842924+00:00",
-    "review_required": true,
-    "strikes": 49,
     "last_success_by_school": {
       "johns_creek": "2026-12-08T06:01:16.870343+00:00",
       "north_gwinnett": "2026-12-08T02:31:30.683180+00:00",
-      "chattahoochee": "2026-12-07T19:34:50.490290+00:00",
+      "chattahoochee": "2026-12-08T09:31:10.633489+00:00",
       "northview": "2026-12-07T23:01:06.557552+00:00"
     }
   }
