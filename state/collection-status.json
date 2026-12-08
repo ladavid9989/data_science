@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 3,
+  "school": "north_gwinnett",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-08T13:01:37.534601+00:00",
-  "last_source_attempt_at": "2026-12-08T10:01:37.140479+00:00",
+  "checked_at": "2026-12-08T13:32:09.307563+00:00",
+  "last_source_attempt_at": "2026-12-08T13:31:08.749847+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-08T10:02:07.731533+00:00",
+    "blocked_at": "2026-12-08T13:32:09.305583+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "4WHJf8Mpv8t0v1q5Ak8wLUBJVLL8hjK9pqChxkC04NO2JvUte5aSrg=="
+        "X-Amz-Cf-Id": "VySAQeO72usVCYrSWEWX9LXrWdakvj-YG8FmM5JAAVvjiW1hJmIL4Q=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-08T13:02:07.731544+00:00",
-    "review_required": false,
-    "strikes": 1
+    "retry_after": "2026-12-08T16:32:09.305595+00:00",
+    "review_required": true,
+    "strikes": 2
   },
-  "blocked_at": "2026-12-08T10:02:07.731533+00:00",
+  "blocked_at": "2026-12-08T13:32:09.305583+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/185-Gainford-Ct-Johns-Creek-GA-30097/14659632_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "4WHJf8Mpv8t0v1q5Ak8wLUBJVLL8hjK9pqChxkC04NO2JvUte5aSrg=="
+      "X-Amz-Cf-Id": "VySAQeO72usVCYrSWEWX9LXrWdakvj-YG8FmM5JAAVvjiW1hJmIL4Q=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-08T13:02:07.731544+00:00",
-  "review_required": false,
-  "strikes": 1
+  "retry_after": "2026-12-08T16:32:09.305595+00:00",
+  "review_required": true,
+  "strikes": 2
 }
