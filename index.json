@@ -23466,6 +23466,14 @@
       "rows": 16
     },
     {
+      "path": "snapshots/2026-12-08/johns_creek-fe722c5b9eb7b0a9f6c42fb3fae0d135ff09848811162f39690e1e4ff18441af.json.gz",
+      "run_id": "fe722c5b9eb7b0a9f6c42fb3fae0d135ff09848811162f39690e1e4ff18441af",
+      "school": "johns_creek",
+      "observed_at": "2026-12-08T06:01:17.225108+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-12-08/north_gwinnett-3954d80b14126a2731f43b6def6d6fbe9883cf3c37ed21c398923045aa85cc1c.json.gz",
       "run_id": "3954d80b14126a2731f43b6def6d6fbe9883cf3c37ed21c398923045aa85cc1c",
       "school": "north_gwinnett",
@@ -23475,51 +23483,53 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-08T05:30:54.925801+00:00",
-    "last_source_attempt_at": "2026-12-08T02:30:59.667873+00:00",
+    "checked_at": "2026-12-08T06:01:45.846726+00:00",
+    "last_source_attempt_at": "2026-12-08T06:01:15.025215+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-08T02:32:00.346351+00:00",
+      "blocked_at": "2026-12-08T06:01:45.842912+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "i1QiPu3k8McTqaVzvw4AFqBv-tsmax7_eMMY4NRS4EhhHCeu8dPk3g=="
+          "X-Amz-Cf-Id": "CS_kd3Gk9QtxOrKrUCB8zve-awrqHqSka1kgJmw9Xz99ZHXwAN5iBA=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-08T05:32:00.346365+00:00",
+      "retry_after": "2026-12-08T09:01:45.842924+00:00",
       "review_required": true,
-      "strikes": 48
+      "strikes": 49
     },
-    "blocked_at": "2026-12-08T02:32:00.346351+00:00",
+    "blocked_at": "2026-12-08T06:01:45.842912+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4010-Magnolia-Leaf-Ln-Suwanee-GA-30024/55043854_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "i1QiPu3k8McTqaVzvw4AFqBv-tsmax7_eMMY4NRS4EhhHCeu8dPk3g=="
+        "X-Amz-Cf-Id": "CS_kd3Gk9QtxOrKrUCB8zve-awrqHqSka1kgJmw9Xz99ZHXwAN5iBA=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-08T05:32:00.346365+00:00",
+    "retry_after": "2026-12-08T09:01:45.842924+00:00",
     "review_required": true,
-    "strikes": 48,
+    "strikes": 49,
     "last_success_by_school": {
-      "johns_creek": "2026-12-07T16:31:18.448112+00:00",
+      "johns_creek": "2026-12-08T06:01:16.870343+00:00",
       "north_gwinnett": "2026-12-08T02:31:30.683180+00:00",
       "chattahoochee": "2026-12-07T19:34:50.490290+00:00",
       "northview": "2026-12-07T23:01:06.557552+00:00"
