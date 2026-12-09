@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 3,
+  "school": "chattahoochee",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-09T07:01:23.296350+00:00",
-  "last_source_attempt_at": "2026-12-09T04:01:07.542499+00:00",
+  "checked_at": "2026-12-09T07:32:04.086531+00:00",
+  "last_source_attempt_at": "2026-12-09T07:31:03.641180+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-09T04:01:38.136255+00:00",
+    "blocked_at": "2026-12-09T07:32:04.084015+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "hrRBfHF0hTbyx3_dJO3yZkk58ap3kvRkZjR0qyEYrtQPecA4xVzuuQ=="
+        "X-Amz-Cf-Id": "m9lqHu8aQlvtfSbHGNsltnshVaoWEFAE5GzgDBZKL-WzDBg6gUaOmg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-09T07:01:38.136267+00:00",
-    "review_required": false,
-    "strikes": 1
+    "retry_after": "2026-12-09T10:32:04.084028+00:00",
+    "review_required": true,
+    "strikes": 2
   },
-  "blocked_at": "2026-12-09T04:01:38.136255+00:00",
+  "blocked_at": "2026-12-09T07:32:04.084015+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "hrRBfHF0hTbyx3_dJO3yZkk58ap3kvRkZjR0qyEYrtQPecA4xVzuuQ=="
+      "X-Amz-Cf-Id": "m9lqHu8aQlvtfSbHGNsltnshVaoWEFAE5GzgDBZKL-WzDBg6gUaOmg=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-09T07:01:38.136267+00:00",
-  "review_required": false,
-  "strikes": 1
+  "retry_after": "2026-12-09T10:32:04.084028+00:00",
+  "review_required": true,
+  "strikes": 2
 }

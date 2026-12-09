@@ -23530,6 +23530,14 @@
       "rows": 16
     },
     {
+      "path": "snapshots/2026-12-09/chattahoochee-96e263a045cf5c1476068efc29244eba8f1f63efa9ea2bc4ebafb7b3d5e244d9.json.gz",
+      "run_id": "96e263a045cf5c1476068efc29244eba8f1f63efa9ea2bc4ebafb7b3d5e244d9",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-09T07:31:35.344077+00:00",
+      "quality": "source_complete",
+      "rows": 38
+    },
+    {
       "path": "snapshots/2026-12-09/johns_creek-e99d68639b09d0cbd93c6a9ea81df574e4a54a606d0e1d8c262a6212c042c68e.json.gz",
       "run_id": "e99d68639b09d0cbd93c6a9ea81df574e4a54a606d0e1d8c262a6212c042c68e",
       "school": "johns_creek",
@@ -23563,53 +23571,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 3,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-09T07:01:23.296350+00:00",
-    "last_source_attempt_at": "2026-12-09T04:01:07.542499+00:00",
+    "checked_at": "2026-12-09T07:32:04.086531+00:00",
+    "last_source_attempt_at": "2026-12-09T07:31:03.641180+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-09T04:01:38.136255+00:00",
+      "blocked_at": "2026-12-09T07:32:04.084015+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "hrRBfHF0hTbyx3_dJO3yZkk58ap3kvRkZjR0qyEYrtQPecA4xVzuuQ=="
+          "X-Amz-Cf-Id": "m9lqHu8aQlvtfSbHGNsltnshVaoWEFAE5GzgDBZKL-WzDBg6gUaOmg=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-09T07:01:38.136267+00:00",
-      "review_required": false,
-      "strikes": 1
+      "retry_after": "2026-12-09T10:32:04.084028+00:00",
+      "review_required": true,
+      "strikes": 2
     },
-    "blocked_at": "2026-12-09T04:01:38.136255+00:00",
+    "blocked_at": "2026-12-09T07:32:04.084015+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "hrRBfHF0hTbyx3_dJO3yZkk58ap3kvRkZjR0qyEYrtQPecA4xVzuuQ=="
+        "X-Amz-Cf-Id": "m9lqHu8aQlvtfSbHGNsltnshVaoWEFAE5GzgDBZKL-WzDBg6gUaOmg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-09T07:01:38.136267+00:00",
-    "review_required": false,
-    "strikes": 1,
+    "retry_after": "2026-12-09T10:32:04.084028+00:00",
+    "review_required": true,
+    "strikes": 2,
     "last_success_by_school": {
       "johns_creek": "2026-12-09T04:01:08.445443+00:00",
       "north_gwinnett": "2026-12-09T03:31:28.255045+00:00",
-      "chattahoochee": "2026-12-08T20:31:07.292139+00:00",
+      "chattahoochee": "2026-12-09T07:31:35.079680+00:00",
       "northview": "2026-12-09T00:01:36.158141+00:00"
     }
   }
