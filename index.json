@@ -23530,6 +23530,22 @@
       "rows": 16
     },
     {
+      "path": "snapshots/2026-12-09/north_gwinnett-009d8433c7568050ea89ba394b2809be78980c4b4bd5a0116ee3dc97487d04d4.json.gz",
+      "run_id": "009d8433c7568050ea89ba394b2809be78980c4b4bd5a0116ee3dc97487d04d4",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-09T03:31:58.273104+00:00",
+      "quality": "source_complete",
+      "rows": 80
+    },
+    {
+      "path": "snapshots/2026-12-09/north_gwinnett-23719d8cef7afb845dd91d2c42f668c9a3e6a903e0454d8a413feb1788c9af7c.json.gz",
+      "run_id": "23719d8cef7afb845dd91d2c42f668c9a3e6a903e0454d8a413feb1788c9af7c",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-09T03:31:28.432205+00:00",
+      "quality": "source_complete",
+      "rows": 79
+    },
+    {
       "path": "snapshots/2026-12-09/northview-73ef98525217fe90d2275b8a05a7c7e04872cc7eea572a549dbb37759bd9596c.json.gz",
       "run_id": "73ef98525217fe90d2275b8a05a7c7e04872cc7eea572a549dbb37759bd9596c",
       "school": "northview",
@@ -23539,11 +23555,13 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "checkpointed",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-09T03:01:13.160571+00:00",
-    "last_source_attempt_at": "2026-12-09T00:01:05.438668+00:00",
+    "checked_at": "2026-12-09T03:31:58.442079+00:00",
+    "last_source_attempt_at": "2026-12-09T03:30:57.374380+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-09T00:02:05.864294+00:00",
       "diagnostics": {
@@ -23560,31 +23578,14 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-09T03:31:58.271574+00:00",
       "retry_after": "2026-12-09T03:02:05.864305+00:00",
-      "review_required": true,
-      "strikes": 5
+      "review_required": false,
+      "strikes": 0
     },
-    "blocked_at": "2026-12-09T00:02:05.864294+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "mjlB1ue5LbN43Tg8XtBN4aKgd5lsH-KA-LYCLBqwgqwRjOBEQPAQWg=="
-      },
-      "response_kind": "human_verification",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-09T03:02:05.864305+00:00",
-    "review_required": true,
-    "strikes": 5,
     "last_success_by_school": {
       "johns_creek": "2026-12-08T17:01:10.275171+00:00",
-      "north_gwinnett": "2026-12-08T13:31:39.567342+00:00",
+      "north_gwinnett": "2026-12-09T03:31:28.255045+00:00",
       "chattahoochee": "2026-12-08T20:31:07.292139+00:00",
       "northview": "2026-12-09T00:01:36.158141+00:00"
     }

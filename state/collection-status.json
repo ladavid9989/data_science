@@ -1,9 +1,11 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "checkpointed",
+  "requests": 3,
+  "school": "north_gwinnett",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-09T03:01:13.160571+00:00",
-  "last_source_attempt_at": "2026-12-09T00:01:05.438668+00:00",
+  "checked_at": "2026-12-09T03:31:58.442079+00:00",
+  "last_source_attempt_at": "2026-12-09T03:30:57.374380+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-09T00:02:05.864294+00:00",
     "diagnostics": {
@@ -20,26 +22,9 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
+    "resolved_at": "2026-12-09T03:31:58.271574+00:00",
     "retry_after": "2026-12-09T03:02:05.864305+00:00",
-    "review_required": true,
-    "strikes": 5
-  },
-  "blocked_at": "2026-12-09T00:02:05.864294+00:00",
-  "diagnostics": {
-    "base_wait_seconds": 10800,
-    "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
-    "response_headers": {
-      "Content-Type": "text/html",
-      "Server": "CloudFront",
-      "X-Amz-Cf-Id": "mjlB1ue5LbN43Tg8XtBN4aKgd5lsH-KA-LYCLBqwgqwRjOBEQPAQWg=="
-    },
-    "response_kind": "human_verification",
-    "retry_after_header": "",
-    "server_wait_seconds": null
-  },
-  "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-09T03:02:05.864305+00:00",
-  "review_required": true,
-  "strikes": 5
+    "review_required": false,
+    "strikes": 0
+  }
 }
