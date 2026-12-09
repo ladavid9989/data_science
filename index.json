@@ -23595,12 +23595,10 @@
     }
   ],
   "collection_status": {
-    "status": "blocked",
-    "requests": 2,
-    "school": "johns_creek",
-    "error": "HTTP 403: source access stopped",
+    "status": "cooldown",
+    "requests": 0,
     "version": 1,
-    "checked_at": "2026-12-09T18:01:32.240013+00:00",
+    "checked_at": "2026-12-09T18:31:05.226278+00:00",
     "last_source_attempt_at": "2026-12-09T18:01:01.613207+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-09T18:01:32.230111+00:00",
