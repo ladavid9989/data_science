@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "chattahoochee",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-09T21:01:08.484652+00:00",
-  "last_source_attempt_at": "2026-12-09T18:01:01.613207+00:00",
+  "checked_at": "2026-12-09T21:31:34.324295+00:00",
+  "last_source_attempt_at": "2026-12-09T21:31:03.689383+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-09T18:01:32.230111+00:00",
+    "blocked_at": "2026-12-09T21:31:34.318950+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/10630-Wren-Ridge-Rd-Johns-Creek-GA-30022/14655661_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "wOndsrIqlwNUbGHAFXcI61pl5LKBWPLETs9oZNUisK08QXcPbfaidg=="
+        "X-Amz-Cf-Id": "_w7UnyahsFJoI9PHgtLAiprLzP7NpoUYPnUXvfWmmRzQMFn4PMynTA=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-09T21:01:32.230120+00:00",
+    "retry_after": "2026-12-10T00:31:34.318963+00:00",
     "review_required": true,
-    "strikes": 5
+    "strikes": 6
   },
-  "blocked_at": "2026-12-09T18:01:32.230111+00:00",
+  "blocked_at": "2026-12-09T21:31:34.318950+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/10630-Wren-Ridge-Rd-Johns-Creek-GA-30022/14655661_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "wOndsrIqlwNUbGHAFXcI61pl5LKBWPLETs9oZNUisK08QXcPbfaidg=="
+      "X-Amz-Cf-Id": "_w7UnyahsFJoI9PHgtLAiprLzP7NpoUYPnUXvfWmmRzQMFn4PMynTA=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-09T21:01:32.230120+00:00",
+  "retry_after": "2026-12-10T00:31:34.318963+00:00",
   "review_required": true,
-  "strikes": 5
+  "strikes": 6
 }
