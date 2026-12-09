@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-09T10:31:04.164418+00:00",
-  "last_source_attempt_at": "2026-12-09T07:31:03.641180+00:00",
+  "checked_at": "2026-12-09T11:01:41.055662+00:00",
+  "last_source_attempt_at": "2026-12-09T11:01:10.148152+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-09T07:32:04.084015+00:00",
+    "blocked_at": "2026-12-09T11:01:41.042120+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "m9lqHu8aQlvtfSbHGNsltnshVaoWEFAE5GzgDBZKL-WzDBg6gUaOmg=="
+        "X-Amz-Cf-Id": "4bLOWezJJ8DW3ueyiG3eh3et5GaNlRMc4EqKqGNmjeLNjBTEQM_Dkg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-09T10:32:04.084028+00:00",
+    "retry_after": "2026-12-09T14:01:41.042133+00:00",
     "review_required": true,
-    "strikes": 2
+    "strikes": 3
   },
-  "blocked_at": "2026-12-09T07:32:04.084015+00:00",
+  "blocked_at": "2026-12-09T11:01:41.042120+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/480-Stambridge-Ct-Johns-Creek-GA-30005/35818338_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "m9lqHu8aQlvtfSbHGNsltnshVaoWEFAE5GzgDBZKL-WzDBg6gUaOmg=="
+      "X-Amz-Cf-Id": "4bLOWezJJ8DW3ueyiG3eh3et5GaNlRMc4EqKqGNmjeLNjBTEQM_Dkg=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-09T10:32:04.084028+00:00",
+  "retry_after": "2026-12-09T14:01:41.042133+00:00",
   "review_required": true,
-  "strikes": 2
+  "strikes": 3
 }
