@@ -1,10 +1,8 @@
 {
-  "status": "blocked",
-  "requests": 2,
-  "school": "johns_creek",
-  "error": "HTTP 403: source access stopped",
+  "status": "cooldown",
+  "requests": 0,
   "version": 1,
-  "checked_at": "2026-12-10T08:01:39.906069+00:00",
+  "checked_at": "2026-12-10T08:31:01.163992+00:00",
   "last_source_attempt_at": "2026-12-10T08:01:09.321924+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-10T08:01:39.900566+00:00",
