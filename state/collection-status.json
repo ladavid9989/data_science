@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 3,
+  "school": "north_gwinnett",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-10T04:01:16.314584+00:00",
-  "last_source_attempt_at": "2026-12-10T01:01:09.053915+00:00",
+  "checked_at": "2026-12-10T04:32:01.918166+00:00",
+  "last_source_attempt_at": "2026-12-10T04:31:01.344671+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-10T01:01:39.748432+00:00",
+    "blocked_at": "2026-12-10T04:32:01.915834+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/4463-Thach-Ave-Sugar-Hill-GA-30518/172439797_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "eyNtYqNdenu-8rFEVp8dBXp7vZxVfgBKhb22pS6SYK7f0TvPrDw2Ow=="
+        "X-Amz-Cf-Id": "Gc_eWTiC5s2aC_cHkFUOqmlLzoosqSmcOX5-IoG8YGUni6kE20TGlg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-10T04:01:39.748443+00:00",
+    "retry_after": "2026-12-10T07:32:01.915845+00:00",
     "review_required": true,
-    "strikes": 7
+    "strikes": 8
   },
-  "blocked_at": "2026-12-10T01:01:39.748432+00:00",
+  "blocked_at": "2026-12-10T04:32:01.915834+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/4463-Thach-Ave-Sugar-Hill-GA-30518/172439797_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "eyNtYqNdenu-8rFEVp8dBXp7vZxVfgBKhb22pS6SYK7f0TvPrDw2Ow=="
+      "X-Amz-Cf-Id": "Gc_eWTiC5s2aC_cHkFUOqmlLzoosqSmcOX5-IoG8YGUni6kE20TGlg=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-10T04:01:39.748443+00:00",
+  "retry_after": "2026-12-10T07:32:01.915845+00:00",
   "review_required": true,
-  "strikes": 7
+  "strikes": 8
 }
