@@ -23602,6 +23602,14 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-10/chattahoochee-0cb5ef53163f655ee9ce9deabfcc31dd2ba3c43fdce72e31cd6a45f48de317e2.json.gz",
+      "run_id": "0cb5ef53163f655ee9ce9deabfcc31dd2ba3c43fdce72e31cd6a45f48de317e2",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-10T11:31:07.618276+00:00",
+      "quality": "source_complete",
+      "rows": 38
+    },
+    {
       "path": "snapshots/2026-12-10/johns_creek-19534855b91215480537224f4e336083435385e69af7634b13a7f6d3b80b0cd0.json.gz",
       "run_id": "19534855b91215480537224f4e336083435385e69af7634b13a7f6d3b80b0cd0",
       "school": "johns_creek",
@@ -23627,53 +23635,55 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "chattahoochee",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-10T11:01:34.832144+00:00",
-    "last_source_attempt_at": "2026-12-10T08:01:09.321924+00:00",
+    "checked_at": "2026-12-10T11:31:36.923030+00:00",
+    "last_source_attempt_at": "2026-12-10T11:31:06.143762+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-10T08:01:39.900566+00:00",
+      "blocked_at": "2026-12-10T11:31:36.916971+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/10630-Wren-Ridge-Rd-Johns-Creek-GA-30022/14655661_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "awpSNt7TgVEY3M9uy5VD5bg-zS1-R3u588MPfFWYsz_KJzzwmodg3g=="
+          "X-Amz-Cf-Id": "vcRBpBdeTzecfWDH-mcTNQWU_ZtFsviRDRtghgfFh2oX3rqGd91FiQ=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-10T11:01:39.900578+00:00",
+      "retry_after": "2026-12-10T14:31:36.916981+00:00",
       "review_required": true,
-      "strikes": 9
+      "strikes": 10
     },
-    "blocked_at": "2026-12-10T08:01:39.900566+00:00",
+    "blocked_at": "2026-12-10T11:31:36.916971+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/10630-Wren-Ridge-Rd-Johns-Creek-GA-30022/14655661_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "awpSNt7TgVEY3M9uy5VD5bg-zS1-R3u588MPfFWYsz_KJzzwmodg3g=="
+        "X-Amz-Cf-Id": "vcRBpBdeTzecfWDH-mcTNQWU_ZtFsviRDRtghgfFh2oX3rqGd91FiQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-10T11:01:39.900578+00:00",
+    "retry_after": "2026-12-10T14:31:36.916981+00:00",
     "review_required": true,
-    "strikes": 9,
+    "strikes": 10,
     "last_success_by_school": {
       "johns_creek": "2026-12-10T08:01:10.245564+00:00",
       "north_gwinnett": "2026-12-10T04:31:32.264580+00:00",
-      "chattahoochee": "2026-12-09T21:31:04.648721+00:00",
+      "chattahoochee": "2026-12-10T11:31:07.352173+00:00",
       "northview": "2026-12-10T01:01:28.145518+00:00"
     }
   }
