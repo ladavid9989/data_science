@@ -1,45 +1,47 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 2,
+  "school": "johns_creek",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-10T07:31:04.899625+00:00",
-  "last_source_attempt_at": "2026-12-10T04:31:01.344671+00:00",
+  "checked_at": "2026-12-10T08:01:39.906069+00:00",
+  "last_source_attempt_at": "2026-12-10T08:01:09.321924+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-10T04:32:01.915834+00:00",
+    "blocked_at": "2026-12-10T08:01:39.900566+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/4463-Thach-Ave-Sugar-Hill-GA-30518/172439797_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "Gc_eWTiC5s2aC_cHkFUOqmlLzoosqSmcOX5-IoG8YGUni6kE20TGlg=="
+        "X-Amz-Cf-Id": "awpSNt7TgVEY3M9uy5VD5bg-zS1-R3u588MPfFWYsz_KJzzwmodg3g=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-10T07:32:01.915845+00:00",
+    "retry_after": "2026-12-10T11:01:39.900578+00:00",
     "review_required": true,
-    "strikes": 8
+    "strikes": 9
   },
-  "blocked_at": "2026-12-10T04:32:01.915834+00:00",
+  "blocked_at": "2026-12-10T08:01:39.900566+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
-    "request_path": "https://www.zillow.com/homedetails/4463-Thach-Ave-Sugar-Hill-GA-30518/172439797_zpid/",
+    "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "Gc_eWTiC5s2aC_cHkFUOqmlLzoosqSmcOX5-IoG8YGUni6kE20TGlg=="
+      "X-Amz-Cf-Id": "awpSNt7TgVEY3M9uy5VD5bg-zS1-R3u588MPfFWYsz_KJzzwmodg3g=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-10T07:32:01.915845+00:00",
+  "retry_after": "2026-12-10T11:01:39.900578+00:00",
   "review_required": true,
-  "strikes": 8
+  "strikes": 9
 }
