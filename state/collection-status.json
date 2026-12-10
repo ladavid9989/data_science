@@ -1,10 +1,8 @@
 {
-  "status": "blocked",
-  "requests": 2,
-  "school": "northview",
-  "error": "HTTP 403: source access stopped",
+  "status": "cooldown",
+  "requests": 0,
   "version": 1,
-  "checked_at": "2026-12-10T01:01:39.751184+00:00",
+  "checked_at": "2026-12-10T01:31:03.897635+00:00",
   "last_source_attempt_at": "2026-12-10T01:01:09.053915+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-10T01:01:39.748432+00:00",
