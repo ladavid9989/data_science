@@ -23618,6 +23618,14 @@
       "rows": 12
     },
     {
+      "path": "snapshots/2026-12-10/johns_creek-29df60813fd882261051e5560fa69592b10c89d206762112f2ba0c733cf8fb61.json.gz",
+      "run_id": "29df60813fd882261051e5560fa69592b10c89d206762112f2ba0c733cf8fb61",
+      "school": "johns_creek",
+      "observed_at": "2026-12-10T22:01:34.648810+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-12-10/north_gwinnett-a334bbffeee6864b7937677af78d290ac553189712eecf5f07311a05388331bd.json.gz",
       "run_id": "a334bbffeee6864b7937677af78d290ac553189712eecf5f07311a05388331bd",
       "school": "north_gwinnett",
@@ -23651,51 +23659,53 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 2,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-10T21:31:22.388366+00:00",
-    "last_source_attempt_at": "2026-12-10T18:31:11.343779+00:00",
+    "checked_at": "2026-12-10T22:02:04.095063+00:00",
+    "last_source_attempt_at": "2026-12-10T22:01:33.543897+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-10T18:32:11.877221+00:00",
+      "blocked_at": "2026-12-10T22:02:04.061160+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/3700-Creek-Mist-Lndg-Suwanee-GA-30024/14831602_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "ueHzgjAf0bHDl2sYzRqvgB9NsxXbTmFksVIVTJv0NiGepVYtRoO8Uw=="
+          "X-Amz-Cf-Id": "YVy6piY3jDUHSZkyKW5ZYZQaJDQ_G4t4VbOnCTFVZZTXBUeHYcmjOg=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-10T21:32:11.877232+00:00",
+      "retry_after": "2026-12-11T01:02:04.061172+00:00",
       "review_required": true,
-      "strikes": 12
+      "strikes": 13
     },
-    "blocked_at": "2026-12-10T18:32:11.877221+00:00",
+    "blocked_at": "2026-12-10T22:02:04.061160+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/3700-Creek-Mist-Lndg-Suwanee-GA-30024/14831602_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/515-Lathkil-Ct-Johns-Creek-GA-30022/14679433_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "ueHzgjAf0bHDl2sYzRqvgB9NsxXbTmFksVIVTJv0NiGepVYtRoO8Uw=="
+        "X-Amz-Cf-Id": "YVy6piY3jDUHSZkyKW5ZYZQaJDQ_G4t4VbOnCTFVZZTXBUeHYcmjOg=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-10T21:32:11.877232+00:00",
+    "retry_after": "2026-12-11T01:02:04.061172+00:00",
     "review_required": true,
-    "strikes": 12,
+    "strikes": 13,
     "last_success_by_school": {
-      "johns_creek": "2026-12-10T08:01:10.245564+00:00",
+      "johns_creek": "2026-12-10T22:01:34.421421+00:00",
       "north_gwinnett": "2026-12-10T18:31:42.130853+00:00",
       "chattahoochee": "2026-12-10T11:31:07.352173+00:00",
       "northview": "2026-12-10T15:01:07.580561+00:00"
