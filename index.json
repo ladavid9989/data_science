@@ -23666,6 +23666,14 @@
       "rows": 39
     },
     {
+      "path": "snapshots/2026-12-11/north_gwinnett-a02419e172ded7f09cd24ce75d038f079e2a341b595c0956c0a0b58371364a4f.json.gz",
+      "run_id": "a02419e172ded7f09cd24ce75d038f079e2a341b595c0956c0a0b58371364a4f",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-11T08:32:00.751629+00:00",
+      "quality": "source_complete",
+      "rows": 73
+    },
+    {
       "path": "snapshots/2026-12-11/northview-dba5fd0876ed7941f26b4f1f91a1a23b3e3d5dec80a29f1b2ee912c25cc66b44.json.gz",
       "run_id": "dba5fd0876ed7941f26b4f1f91a1a23b3e3d5dec80a29f1b2ee912c25cc66b44",
       "school": "northview",
@@ -23675,52 +23683,54 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-11T08:01:01.149568+00:00",
-    "last_source_attempt_at": "2026-12-11T05:01:12.945834+00:00",
+    "checked_at": "2026-12-11T08:32:30.157617+00:00",
+    "last_source_attempt_at": "2026-12-11T08:31:29.633049+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-11T05:01:43.623332+00:00",
+      "blocked_at": "2026-12-11T08:32:30.155163+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+        "request_path": "https://www.zillow.com/homedetails/3700-Creek-Mist-Lndg-Suwanee-GA-30024/14831602_zpid/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "ruMGMaNcx3w9WF770fe2ZrHyDMf1oxoBzzxeTMNdRnCZFzOqE3e5Pg=="
+          "X-Amz-Cf-Id": "g-4mTVo3wHiausl-C4SCZSYzWvTKcRNqt0b48V8HkWbsMtkaUKu3hA=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-11T08:01:43.623343+00:00",
+      "retry_after": "2026-12-11T11:32:30.155176+00:00",
       "review_required": true,
-      "strikes": 15
+      "strikes": 16
     },
-    "blocked_at": "2026-12-11T05:01:43.623332+00:00",
+    "blocked_at": "2026-12-11T08:32:30.155163+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
-      "request_path": "https://www.zillow.com/homedetails/120-Croftwood-Ct-Johns-Creek-GA-30097/14660299_zpid/",
+      "request_path": "https://www.zillow.com/homedetails/3700-Creek-Mist-Lndg-Suwanee-GA-30024/14831602_zpid/",
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "ruMGMaNcx3w9WF770fe2ZrHyDMf1oxoBzzxeTMNdRnCZFzOqE3e5Pg=="
+        "X-Amz-Cf-Id": "g-4mTVo3wHiausl-C4SCZSYzWvTKcRNqt0b48V8HkWbsMtkaUKu3hA=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-11T08:01:43.623343+00:00",
+    "retry_after": "2026-12-11T11:32:30.155176+00:00",
     "review_required": true,
-    "strikes": 15,
+    "strikes": 16,
     "last_success_by_school": {
       "johns_creek": "2026-12-10T22:01:34.421421+00:00",
-      "north_gwinnett": "2026-12-10T18:31:42.130853+00:00",
+      "north_gwinnett": "2026-12-11T08:32:00.471878+00:00",
       "chattahoochee": "2026-12-11T01:31:07.497888+00:00",
       "northview": "2026-12-11T05:01:13.929128+00:00"
     }
