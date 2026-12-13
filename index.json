@@ -24706,6 +24706,14 @@
       "rows": 76
     },
     {
+      "path": "snapshots/2026-12-13/northview-0337864f6c0f38a56775a233b2cdef2def1aec8e763718b0cfe408f1c4372129.json.gz",
+      "run_id": "0337864f6c0f38a56775a233b2cdef2def1aec8e763718b0cfe408f1c4372129",
+      "school": "northview",
+      "observed_at": "2026-12-13T08:30:59.943856+00:00",
+      "quality": "source_complete",
+      "rows": 18
+    },
+    {
       "path": "snapshots/2026-12-13/northview-6d7be0330b840d909c89355b749e4bfd9b901c809a1d95fc6abf06e16f02a1e4.json.gz",
       "run_id": "6d7be0330b840d909c89355b749e4bfd9b901c809a1d95fc6abf06e16f02a1e4",
       "school": "northview",
@@ -24731,11 +24739,13 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "complete",
+    "requests": 1,
+    "school": "northview",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-13T08:01:09.907601+00:00",
-    "last_source_attempt_at": "2026-12-13T05:01:13.695666+00:00",
+    "checked_at": "2026-12-13T08:31:00.318715+00:00",
+    "last_source_attempt_at": "2026-12-13T08:30:59.097413+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-13T05:01:14.311864+00:00",
       "diagnostics": {
@@ -24752,33 +24762,16 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-13T08:31:00.227519+00:00",
       "retry_after": "2026-12-13T08:01:14.311877+00:00",
       "review_required": false,
-      "strikes": 1
+      "strikes": 0
     },
-    "blocked_at": "2026-12-13T05:01:14.311864+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/schools/102378/northview-high-school/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "lXnYuH2OYAcqZdKb3rw7c7nvIqBZuWA_BYGMacoswE1o-JoNpUgHaA=="
-      },
-      "response_kind": "human_verification",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-13T08:01:14.311877+00:00",
-    "review_required": false,
-    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-13T04:01:18.637556+00:00",
       "north_gwinnett": "2026-12-13T03:31:34.828935+00:00",
       "chattahoochee": "2026-12-13T04:31:01.604457+00:00",
-      "northview": "2026-12-13T03:01:30.732344+00:00"
+      "northview": "2026-12-13T08:30:59.760906+00:00"
     }
   }
 }
