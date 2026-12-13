@@ -24810,6 +24810,14 @@
       "rows": 18
     },
     {
+      "path": "snapshots/2026-12-13/northview-390408a7b46dd0ab9becddb1e1b6a7affb5cbb640e306fde9e1b8371c87adc20.json.gz",
+      "run_id": "390408a7b46dd0ab9becddb1e1b6a7affb5cbb640e306fde9e1b8371c87adc20",
+      "school": "northview",
+      "observed_at": "2026-12-13T14:01:32.746230+00:00",
+      "quality": "source_complete",
+      "rows": 19
+    },
+    {
       "path": "snapshots/2026-12-13/northview-6d7be0330b840d909c89355b749e4bfd9b901c809a1d95fc6abf06e16f02a1e4.json.gz",
       "run_id": "6d7be0330b840d909c89355b749e4bfd9b901c809a1d95fc6abf06e16f02a1e4",
       "school": "northview",
@@ -24822,6 +24830,14 @@
       "run_id": "81e20db9960f408b79bd40520d51974974bf75eb6808a6a4152f193417d3ac09",
       "school": "northview",
       "observed_at": "2026-12-13T10:01:15.787456+00:00",
+      "quality": "source_complete",
+      "rows": 18
+    },
+    {
+      "path": "snapshots/2026-12-13/northview-84b21c9857cbeca5501e15bb149520e24a6362924003610c31ad1a28db6d8af8.json.gz",
+      "run_id": "84b21c9857cbeca5501e15bb149520e24a6362924003610c31ad1a28db6d8af8",
+      "school": "northview",
+      "observed_at": "2026-12-13T14:01:02.426347+00:00",
       "quality": "source_complete",
       "rows": 18
     },
@@ -24853,11 +24869,11 @@
   "collection_status": {
     "status": "complete",
     "requests": 2,
-    "school": "chattahoochee",
+    "school": "northview",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-13T13:32:32.420621+00:00",
-    "last_source_attempt_at": "2026-12-13T13:32:00.844416+00:00",
+    "checked_at": "2026-12-13T14:01:32.944834+00:00",
+    "last_source_attempt_at": "2026-12-13T14:01:01.403643+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-13T05:01:14.311864+00:00",
       "diagnostics": {
@@ -24883,7 +24899,7 @@
       "johns_creek": "2026-12-13T13:01:13.109106+00:00",
       "north_gwinnett": "2026-12-13T12:31:38.347208+00:00",
       "chattahoochee": "2026-12-13T13:32:01.765730+00:00",
-      "northview": "2026-12-13T12:01:32.900832+00:00"
+      "northview": "2026-12-13T14:01:02.241845+00:00"
     }
   }
 }
