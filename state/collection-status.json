@@ -1,11 +1,11 @@
 {
   "status": "complete",
-  "requests": 3,
-  "school": "chattahoochee",
+  "requests": 1,
+  "school": "northview",
   "error": null,
   "version": 1,
-  "checked_at": "2026-12-15T03:32:20.150621+00:00",
-  "last_source_attempt_at": "2026-12-15T03:31:18.434066+00:00",
+  "checked_at": "2026-12-15T04:01:20.514883+00:00",
+  "last_source_attempt_at": "2026-12-15T04:01:18.787094+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-13T05:01:14.311864+00:00",
     "diagnostics": {
