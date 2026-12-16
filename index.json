@@ -26506,6 +26506,14 @@
       "rows": 74
     },
     {
+      "path": "snapshots/2026-12-16/north_gwinnett-890291ce18d5e2611bc764d31158c660ab28ed64ada759c6fda61c57489b8712.json.gz",
+      "run_id": "890291ce18d5e2611bc764d31158c660ab28ed64ada759c6fda61c57489b8712",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-16T22:01:42.408519+00:00",
+      "quality": "source_complete",
+      "rows": 77
+    },
+    {
       "path": "snapshots/2026-12-16/north_gwinnett-8f4855de823766994f1e3d66fa86c73ca55a76d755eef7f8392ff558e9b7d99f.json.gz",
       "run_id": "8f4855de823766994f1e3d66fa86c73ca55a76d755eef7f8392ff558e9b7d99f",
       "school": "north_gwinnett",
@@ -26560,6 +26568,14 @@
       "observed_at": "2026-12-16T14:31:51.131908+00:00",
       "quality": "source_complete",
       "rows": 74
+    },
+    {
+      "path": "snapshots/2026-12-16/north_gwinnett-ba3271a30cc403528c18f7f9a62dee35fba880ccf554ecc984ead647600068e1.json.gz",
+      "run_id": "ba3271a30cc403528c18f7f9a62dee35fba880ccf554ecc984ead647600068e1",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-16T22:02:12.278834+00:00",
+      "quality": "source_complete",
+      "rows": 78
     },
     {
       "path": "snapshots/2026-12-16/north_gwinnett-c485382c075d03c00ea9d4d6a81894f54d36f480c299165ced0359b2d0286ec0.json.gz",
@@ -26683,11 +26699,13 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "checkpointed",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-16T21:31:11.674638+00:00",
-    "last_source_attempt_at": "2026-12-16T18:31:12.231638+00:00",
+    "checked_at": "2026-12-16T22:02:12.457759+00:00",
+    "last_source_attempt_at": "2026-12-16T22:01:11.412345+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
       "diagnostics": {
@@ -26704,31 +26722,14 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-16T22:02:12.277263+00:00",
       "retry_after": "2026-12-16T21:31:12.773844+00:00",
       "review_required": false,
-      "strikes": 1
+      "strikes": 0
     },
-    "blocked_at": "2026-12-16T18:31:12.773832+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/schools/102507/north-gwinnett-high-school/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "bNVviZxoqbc06OCP-Z_I1CUd89EXsE-aUvVsuB6s-cgt9xCjZgvWKw=="
-      },
-      "response_kind": "human_verification",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-16T21:31:12.773844+00:00",
-    "review_required": false,
-    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-16T17:01:21.577878+00:00",
-      "north_gwinnett": "2026-12-16T16:32:28.245562+00:00",
+      "north_gwinnett": "2026-12-16T22:01:42.227868+00:00",
       "chattahoochee": "2026-12-16T17:31:17.800681+00:00",
       "northview": "2026-12-16T18:01:30.127149+00:00"
     }
