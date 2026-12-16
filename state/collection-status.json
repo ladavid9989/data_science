@@ -1,11 +1,11 @@
 {
-  "status": "error",
+  "status": "complete",
   "requests": 1,
   "school": "johns_creek",
-  "error": "The read operation timed out",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-16T01:01:50.021299+00:00",
-  "last_source_attempt_at": "2026-12-16T01:01:19.031097+00:00",
+  "checked_at": "2026-12-16T01:31:15.405995+00:00",
+  "last_source_attempt_at": "2026-12-16T01:31:13.802944+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-13T05:01:14.311864+00:00",
     "diagnostics": {
