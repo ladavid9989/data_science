@@ -27090,10 +27090,26 @@
       "rows": 77
     },
     {
+      "path": "snapshots/2026-12-17/northview-0ed76e2c495ad0af35b201106b90fcd60ce974df0bdcf505ebb05650f6178884.json.gz",
+      "run_id": "0ed76e2c495ad0af35b201106b90fcd60ce974df0bdcf505ebb05650f6178884",
+      "school": "northview",
+      "observed_at": "2026-12-17T17:01:49.463014+00:00",
+      "quality": "source_complete",
+      "rows": 18
+    },
+    {
       "path": "snapshots/2026-12-17/northview-17198bcf21eef8ba377dff5d833c76386a96c9acc94c23e4179dceb8eeac967f.json.gz",
       "run_id": "17198bcf21eef8ba377dff5d833c76386a96c9acc94c23e4179dceb8eeac967f",
       "school": "northview",
       "observed_at": "2026-12-17T03:01:19.799425+00:00",
+      "quality": "source_complete",
+      "rows": 17
+    },
+    {
+      "path": "snapshots/2026-12-17/northview-1a8b78557206e1b6ac9e971042900d4f700ce75565868b5a21a429e0ef3a05f4.json.gz",
+      "run_id": "1a8b78557206e1b6ac9e971042900d4f700ce75565868b5a21a429e0ef3a05f4",
+      "school": "northview",
+      "observed_at": "2026-12-17T17:01:19.247595+00:00",
       "quality": "source_complete",
       "rows": 17
     },
@@ -27156,12 +27172,12 @@
   ],
   "collection_status": {
     "status": "complete",
-    "requests": 3,
-    "school": "chattahoochee",
+    "requests": 2,
+    "school": "northview",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-17T16:32:25.495519+00:00",
-    "last_source_attempt_at": "2026-12-17T16:31:23.335599+00:00",
+    "checked_at": "2026-12-17T17:01:49.637278+00:00",
+    "last_source_attempt_at": "2026-12-17T17:01:18.266209+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
       "diagnostics": {
@@ -27187,7 +27203,7 @@
       "johns_creek": "2026-12-17T16:01:39.302791+00:00",
       "north_gwinnett": "2026-12-17T15:31:50.366389+00:00",
       "chattahoochee": "2026-12-17T16:31:24.528851+00:00",
-      "northview": "2026-12-17T15:01:26.346308+00:00"
+      "northview": "2026-12-17T17:01:19.066508+00:00"
     }
   }
 }
