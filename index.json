@@ -26827,12 +26827,11 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 2,
-    "school": "chattahoochee",
-    "error": null,
+    "status": "interval_wait",
+    "requests": 0,
+    "next_batch_at": "2026-12-17T02:56:26.719206+00:00",
     "version": 1,
-    "checked_at": "2026-12-17T02:31:58.311235+00:00",
+    "checked_at": "2026-12-17T02:50:09.210991+00:00",
     "last_source_attempt_at": "2026-12-17T02:31:26.719206+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
