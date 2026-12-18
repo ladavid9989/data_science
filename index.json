@@ -27386,6 +27386,22 @@
       "rows": 14
     },
     {
+      "path": "snapshots/2026-12-18/north_gwinnett-17115c2be640882c6c8bce14e7eb557a123d0adaadf9eb36d6c0e73ea93f47a2.json.gz",
+      "run_id": "17115c2be640882c6c8bce14e7eb557a123d0adaadf9eb36d6c0e73ea93f47a2",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-18T05:31:50.826259+00:00",
+      "quality": "source_complete",
+      "rows": 78
+    },
+    {
+      "path": "snapshots/2026-12-18/north_gwinnett-57852ab41032a7a61d0ba2a7269e1aab48f167f06ec0ecd9e4777011453d1c33.json.gz",
+      "run_id": "57852ab41032a7a61d0ba2a7269e1aab48f167f06ec0ecd9e4777011453d1c33",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-18T05:32:20.843812+00:00",
+      "quality": "source_complete",
+      "rows": 79
+    },
+    {
       "path": "snapshots/2026-12-18/north_gwinnett-5b126e577a40d01d9429279e4996824cba02210775b0962847f5af6c54f90ac1.json.gz",
       "run_id": "5b126e577a40d01d9429279e4996824cba02210775b0962847f5af6c54f90ac1",
       "school": "north_gwinnett",
@@ -27443,12 +27459,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-18T05:26:38.322301+00:00",
+    "status": "checkpointed",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-18T05:20:26.657174+00:00",
-    "last_source_attempt_at": "2026-12-18T05:01:38.322301+00:00",
+    "checked_at": "2026-12-18T05:32:21.089745+00:00",
+    "last_source_attempt_at": "2026-12-18T05:31:19.720852+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
       "diagnostics": {
@@ -27472,7 +27489,7 @@
     },
     "last_success_by_school": {
       "johns_creek": "2026-12-18T04:01:37.883945+00:00",
-      "north_gwinnett": "2026-12-18T03:31:51.709685+00:00",
+      "north_gwinnett": "2026-12-18T05:31:50.580740+00:00",
       "chattahoochee": "2026-12-18T04:31:46.356768+00:00",
       "northview": "2026-12-18T05:01:39.885207+00:00"
     }
