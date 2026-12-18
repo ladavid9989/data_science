@@ -1,10 +1,11 @@
 {
-  "status": "interval_wait",
-  "requests": 0,
-  "next_batch_at": "2026-12-18T17:21:54.766413+00:00",
+  "status": "complete",
+  "requests": 3,
+  "school": "north_gwinnett",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-18T17:01:20.666185+00:00",
-  "last_source_attempt_at": "2026-12-18T16:56:54.766413+00:00",
+  "checked_at": "2026-12-18T17:32:27.209726+00:00",
+  "last_source_attempt_at": "2026-12-18T17:31:25.692345+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-16T18:31:12.773832+00:00",
     "diagnostics": {

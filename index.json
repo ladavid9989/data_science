@@ -27642,6 +27642,22 @@
       "rows": 77
     },
     {
+      "path": "snapshots/2026-12-18/north_gwinnett-96243b5f848043c2e9a3f9674c506f8b7a4698bf7a3aa63fb2dfb11d6b62a03d.json.gz",
+      "run_id": "96243b5f848043c2e9a3f9674c506f8b7a4698bf7a3aa63fb2dfb11d6b62a03d",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-18T17:31:57.128822+00:00",
+      "quality": "source_complete",
+      "rows": 77
+    },
+    {
+      "path": "snapshots/2026-12-18/north_gwinnett-acbf8621b9fe5800527663f5fcb8feb77eadfefa3f4307f9c3e25b5fa5d5aedb.json.gz",
+      "run_id": "acbf8621b9fe5800527663f5fcb8feb77eadfefa3f4307f9c3e25b5fa5d5aedb",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-18T17:32:26.956027+00:00",
+      "quality": "source_complete",
+      "rows": 78
+    },
+    {
       "path": "snapshots/2026-12-18/north_gwinnett-b3eaac39aa04445910a4bc712751215ee7e65f484731e8782a6ea2f13beeb884.json.gz",
       "run_id": "b3eaac39aa04445910a4bc712751215ee7e65f484731e8782a6ea2f13beeb884",
       "school": "north_gwinnett",
@@ -27739,12 +27755,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-18T17:21:54.766413+00:00",
+    "status": "complete",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-18T17:01:20.666185+00:00",
-    "last_source_attempt_at": "2026-12-18T16:56:54.766413+00:00",
+    "checked_at": "2026-12-18T17:32:27.209726+00:00",
+    "last_source_attempt_at": "2026-12-18T17:31:25.692345+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
       "diagnostics": {
@@ -27768,7 +27785,7 @@
     },
     "last_success_by_school": {
       "johns_creek": "2026-12-18T16:01:20.312638+00:00",
-      "north_gwinnett": "2026-12-18T15:31:59.785593+00:00",
+      "north_gwinnett": "2026-12-18T17:31:56.864256+00:00",
       "chattahoochee": "2026-12-18T16:31:58.839506+00:00",
       "northview": "2026-12-18T16:56:55.913063+00:00"
     }
