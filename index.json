@@ -27722,10 +27722,26 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-18/northview-1556972b126ea6b1f80c475f53919e631a99f700d4f28b138c6215bf9fac61da.json.gz",
+      "run_id": "1556972b126ea6b1f80c475f53919e631a99f700d4f28b138c6215bf9fac61da",
+      "school": "northview",
+      "observed_at": "2026-12-18T19:01:59.861978+00:00",
+      "quality": "source_complete",
+      "rows": 18
+    },
+    {
       "path": "snapshots/2026-12-18/northview-2ecc0a8e1598abc19d2d6ddcf6f592a9c22bfed8e97c7ecdd72d2438e2b89568.json.gz",
       "run_id": "2ecc0a8e1598abc19d2d6ddcf6f592a9c22bfed8e97c7ecdd72d2438e2b89568",
       "school": "northview",
       "observed_at": "2026-12-18T07:01:51.136121+00:00",
+      "quality": "source_complete",
+      "rows": 17
+    },
+    {
+      "path": "snapshots/2026-12-18/northview-566abb6ebda6d1fdb43e5d8a8d2a9ac0fc4a18e8d009859520146170898cc016.json.gz",
+      "run_id": "566abb6ebda6d1fdb43e5d8a8d2a9ac0fc4a18e8d009859520146170898cc016",
+      "school": "northview",
+      "observed_at": "2026-12-18T19:01:29.388030+00:00",
       "quality": "source_complete",
       "rows": 17
     },
@@ -27787,13 +27803,13 @@
     }
   ],
   "collection_status": {
-    "status": "checkpointed",
-    "requests": 3,
-    "school": "chattahoochee",
+    "status": "complete",
+    "requests": 2,
+    "school": "northview",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-18T18:32:25.642814+00:00",
-    "last_source_attempt_at": "2026-12-18T18:31:23.756171+00:00",
+    "checked_at": "2026-12-18T19:02:00.117033+00:00",
+    "last_source_attempt_at": "2026-12-18T19:01:28.252623+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
       "diagnostics": {
@@ -27819,7 +27835,7 @@
       "johns_creek": "2026-12-18T18:01:58.778492+00:00",
       "north_gwinnett": "2026-12-18T17:31:56.864256+00:00",
       "chattahoochee": "2026-12-18T18:31:54.708566+00:00",
-      "northview": "2026-12-18T16:56:55.913063+00:00"
+      "northview": "2026-12-18T19:01:29.131076+00:00"
     }
   }
 }
