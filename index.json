@@ -27890,6 +27890,14 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-19/chattahoochee-6724630503a5ca862005e64c50ca7f1cc4414147ccdd798a2427e077f6c4192c.json.gz",
+      "run_id": "6724630503a5ca862005e64c50ca7f1cc4414147ccdd798a2427e077f6c4192c",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-19T01:01:50.264638+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-19/johns_creek-6db8393448f0a7d9eb9e340cfcb55016097dd97d35f044433f55358724c04f67.json.gz",
       "run_id": "6db8393448f0a7d9eb9e340cfcb55016097dd97d35f044433f55358724c04f67",
       "school": "johns_creek",
@@ -27907,12 +27915,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-19T00:54:29.006778+00:00",
+    "status": "error",
+    "requests": 1,
+    "school": "chattahoochee",
+    "error": "The read operation timed out",
     "version": 1,
-    "checked_at": "2026-12-19T00:31:45.192930+00:00",
-    "last_source_attempt_at": "2026-12-19T00:29:29.006778+00:00",
+    "checked_at": "2026-12-19T01:01:50.430942+00:00",
+    "last_source_attempt_at": "2026-12-19T01:01:19.739135+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-16T18:31:12.773832+00:00",
       "diagnostics": {
