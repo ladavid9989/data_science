@@ -1,11 +1,11 @@
 {
-  "status": "checkpointed",
+  "status": "complete",
   "requests": 3,
-  "school": "north_gwinnett",
+  "school": "johns_creek",
   "error": null,
   "version": 1,
-  "checked_at": "2026-12-19T20:02:38.194915+00:00",
-  "last_source_attempt_at": "2026-12-19T20:01:36.726823+00:00",
+  "checked_at": "2026-12-19T20:32:39.871495+00:00",
+  "last_source_attempt_at": "2026-12-19T20:31:38.310005+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-19T15:01:38.522086+00:00",
     "diagnostics": {
