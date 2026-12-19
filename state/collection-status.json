@@ -1,11 +1,13 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "blocked",
+  "requests": 1,
+  "school": "northview",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-19T14:31:15.241676+00:00",
-  "last_source_attempt_at": "2026-12-19T11:31:30.729605+00:00",
+  "checked_at": "2026-12-19T15:01:38.796288+00:00",
+  "last_source_attempt_at": "2026-12-19T15:01:38.152543+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-19T11:31:31.366901+00:00",
+    "blocked_at": "2026-12-19T15:01:38.522086+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -13,18 +15,18 @@
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "PEjKvsf1pORKTDGWNxAszdgUCD2n89O1OrJkvtWnDxeUDNEoFjhapA=="
+        "X-Amz-Cf-Id": "QxrRkvKPW8AyTbR6lnSOQMUhy3m8glFxFWFjlKI2BpWDCyYOsXk9og=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-19T14:31:31.366912+00:00",
-    "review_required": false,
-    "strikes": 1
+    "retry_after": "2026-12-19T18:01:38.522097+00:00",
+    "review_required": true,
+    "strikes": 2
   },
-  "blocked_at": "2026-12-19T11:31:31.366901+00:00",
+  "blocked_at": "2026-12-19T15:01:38.522086+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
@@ -32,14 +34,14 @@
     "response_headers": {
       "Content-Type": "text/html",
       "Server": "CloudFront",
-      "X-Amz-Cf-Id": "PEjKvsf1pORKTDGWNxAszdgUCD2n89O1OrJkvtWnDxeUDNEoFjhapA=="
+      "X-Amz-Cf-Id": "QxrRkvKPW8AyTbR6lnSOQMUhy3m8glFxFWFjlKI2BpWDCyYOsXk9og=="
     },
     "response_kind": "human_verification",
     "retry_after_header": "",
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-19T14:31:31.366912+00:00",
-  "review_required": false,
-  "strikes": 1
+  "retry_after": "2026-12-19T18:01:38.522097+00:00",
+  "review_required": true,
+  "strikes": 2
 }

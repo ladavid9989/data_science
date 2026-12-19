@@ -28146,6 +28146,14 @@
       "rows": 76
     },
     {
+      "path": "snapshots/2026-12-19/northview-a849b86acbfe9f4958c52aac87ec5cf8ad3b59a033dcbc4ae428356459b23f34.json.gz",
+      "run_id": "a849b86acbfe9f4958c52aac87ec5cf8ad3b59a033dcbc4ae428356459b23f34",
+      "school": "northview",
+      "observed_at": "2026-12-19T15:01:38.523363+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-19/northview-b77b7fbb88e2d19e215e0cf5b5126a0882333d0737e4b972f3e02094386a2752.json.gz",
       "run_id": "b77b7fbb88e2d19e215e0cf5b5126a0882333d0737e4b972f3e02094386a2752",
       "school": "northview",
@@ -28187,13 +28195,15 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "blocked",
+    "requests": 1,
+    "school": "northview",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-19T14:31:15.241676+00:00",
-    "last_source_attempt_at": "2026-12-19T11:31:30.729605+00:00",
+    "checked_at": "2026-12-19T15:01:38.796288+00:00",
+    "last_source_attempt_at": "2026-12-19T15:01:38.152543+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-19T11:31:31.366901+00:00",
+      "blocked_at": "2026-12-19T15:01:38.522086+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
@@ -28201,18 +28211,18 @@
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "PEjKvsf1pORKTDGWNxAszdgUCD2n89O1OrJkvtWnDxeUDNEoFjhapA=="
+          "X-Amz-Cf-Id": "QxrRkvKPW8AyTbR6lnSOQMUhy3m8glFxFWFjlKI2BpWDCyYOsXk9og=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-19T14:31:31.366912+00:00",
-      "review_required": false,
-      "strikes": 1
+      "retry_after": "2026-12-19T18:01:38.522097+00:00",
+      "review_required": true,
+      "strikes": 2
     },
-    "blocked_at": "2026-12-19T11:31:31.366901+00:00",
+    "blocked_at": "2026-12-19T15:01:38.522086+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -28220,16 +28230,16 @@
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "PEjKvsf1pORKTDGWNxAszdgUCD2n89O1OrJkvtWnDxeUDNEoFjhapA=="
+        "X-Amz-Cf-Id": "QxrRkvKPW8AyTbR6lnSOQMUhy3m8glFxFWFjlKI2BpWDCyYOsXk9og=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-19T14:31:31.366912+00:00",
-    "review_required": false,
-    "strikes": 1,
+    "retry_after": "2026-12-19T18:01:38.522097+00:00",
+    "review_required": true,
+    "strikes": 2,
     "last_success_by_school": {
       "johns_creek": "2026-12-19T10:31:27.424492+00:00",
       "north_gwinnett": "2026-12-19T10:02:21.582661+00:00",
