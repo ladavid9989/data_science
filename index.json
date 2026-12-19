@@ -28146,6 +28146,14 @@
       "rows": 76
     },
     {
+      "path": "snapshots/2026-12-19/northview-b77b7fbb88e2d19e215e0cf5b5126a0882333d0737e4b972f3e02094386a2752.json.gz",
+      "run_id": "b77b7fbb88e2d19e215e0cf5b5126a0882333d0737e4b972f3e02094386a2752",
+      "school": "northview",
+      "observed_at": "2026-12-19T11:31:31.368286+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-19/northview-bc5f05e7d3a5ee503334658f50a16036de82b50766f074fd1316fa61a6669213.json.gz",
       "run_id": "bc5f05e7d3a5ee503334658f50a16036de82b50766f074fd1316fa61a6669213",
       "school": "northview",
@@ -28179,33 +28187,51 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-19T11:26:28.863251+00:00",
+    "status": "blocked",
+    "requests": 1,
+    "school": "northview",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-19T11:03:22.696337+00:00",
-    "last_source_attempt_at": "2026-12-19T11:01:28.863251+00:00",
+    "checked_at": "2026-12-19T11:31:31.640158+00:00",
+    "last_source_attempt_at": "2026-12-19T11:31:30.729605+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-16T18:31:12.773832+00:00",
+      "blocked_at": "2026-12-19T11:31:31.366901+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/schools/102507/north-gwinnett-high-school/",
+        "request_path": "https://www.zillow.com/schools/102378/northview-high-school/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "bNVviZxoqbc06OCP-Z_I1CUd89EXsE-aUvVsuB6s-cgt9xCjZgvWKw=="
+          "X-Amz-Cf-Id": "PEjKvsf1pORKTDGWNxAszdgUCD2n89O1OrJkvtWnDxeUDNEoFjhapA=="
         },
         "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "resolved_at": "2026-12-16T22:02:12.277263+00:00",
-      "retry_after": "2026-12-16T21:31:12.773844+00:00",
+      "retry_after": "2026-12-19T14:31:31.366912+00:00",
       "review_required": false,
-      "strikes": 0
+      "strikes": 1
     },
+    "blocked_at": "2026-12-19T11:31:31.366901+00:00",
+    "diagnostics": {
+      "base_wait_seconds": 10800,
+      "http_status": 403,
+      "request_path": "https://www.zillow.com/schools/102378/northview-high-school/",
+      "response_headers": {
+        "Content-Type": "text/html",
+        "Server": "CloudFront",
+        "X-Amz-Cf-Id": "PEjKvsf1pORKTDGWNxAszdgUCD2n89O1OrJkvtWnDxeUDNEoFjhapA=="
+      },
+      "response_kind": "human_verification",
+      "retry_after_header": "",
+      "server_wait_seconds": null
+    },
+    "reason": "HTTP 403: source access stopped",
+    "retry_after": "2026-12-19T14:31:31.366912+00:00",
+    "review_required": false,
+    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-19T10:31:27.424492+00:00",
       "north_gwinnett": "2026-12-19T10:02:21.582661+00:00",
