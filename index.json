@@ -28547,12 +28547,11 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 3,
-    "school": "north_gwinnett",
-    "error": null,
+    "status": "interval_wait",
+    "requests": 0,
+    "next_batch_at": "2026-12-20T08:26:11.156233+00:00",
     "version": 1,
-    "checked_at": "2026-12-20T08:02:12.736686+00:00",
+    "checked_at": "2026-12-20T08:08:08.552841+00:00",
     "last_source_attempt_at": "2026-12-20T08:01:11.156233+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-19T15:01:38.522086+00:00",
