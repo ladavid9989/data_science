@@ -1,10 +1,11 @@
 {
-  "status": "interval_wait",
-  "requests": 0,
-  "next_batch_at": "2026-12-20T18:55:59.662780+00:00",
+  "status": "complete",
+  "requests": 1,
+  "school": "johns_creek",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-20T18:52:14.858581+00:00",
-  "last_source_attempt_at": "2026-12-20T18:30:59.662780+00:00",
+  "checked_at": "2026-12-20T19:01:38.057331+00:00",
+  "last_source_attempt_at": "2026-12-20T19:01:36.039872+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-20T11:31:22.346939+00:00",
     "diagnostics": {
