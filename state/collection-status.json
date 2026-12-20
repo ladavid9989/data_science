@@ -1,9 +1,11 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "complete",
+  "requests": 2,
+  "school": "northview",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-20T22:31:00.093810+00:00",
-  "last_source_attempt_at": "2026-12-20T20:01:06.787379+00:00",
+  "checked_at": "2026-12-20T23:02:09.845518+00:00",
+  "last_source_attempt_at": "2026-12-20T23:01:38.343604+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-20T20:01:07.381455+00:00",
     "diagnostics": {
@@ -20,26 +22,9 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
+    "resolved_at": "2026-12-20T23:02:09.465971+00:00",
     "retry_after": "2026-12-20T23:01:07.381463+00:00",
     "review_required": false,
-    "strikes": 1
-  },
-  "blocked_at": "2026-12-20T20:01:07.381455+00:00",
-  "diagnostics": {
-    "base_wait_seconds": 10800,
-    "http_status": 403,
-    "request_path": "https://www.zillow.com/schools/102378/northview-high-school/",
-    "response_headers": {
-      "Content-Type": "text/html",
-      "Server": "CloudFront",
-      "X-Amz-Cf-Id": "7cxs4gtQhxPfN1f9-qmtPbEezUAyOy7a9tc1UiFqrgagGNVTnfer7g=="
-    },
-    "response_kind": "human_verification",
-    "retry_after_header": "",
-    "server_wait_seconds": null
-  },
-  "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-20T23:01:07.381463+00:00",
-  "review_required": false,
-  "strikes": 1
+    "strikes": 0
+  }
 }

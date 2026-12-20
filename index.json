@@ -28714,6 +28714,22 @@
       "rows": 17
     },
     {
+      "path": "snapshots/2026-12-20/northview-67af505145394b840a9e90b724feb5f04bf35c481d7145e1de864e7c1523e933.json.gz",
+      "run_id": "67af505145394b840a9e90b724feb5f04bf35c481d7145e1de864e7c1523e933",
+      "school": "northview",
+      "observed_at": "2026-12-20T23:02:09.591021+00:00",
+      "quality": "source_complete",
+      "rows": 18
+    },
+    {
+      "path": "snapshots/2026-12-20/northview-7ec1e9b8d99913176b1b41cd51ac681d65a49cf917c56ac02b1272082f4d0dcb.json.gz",
+      "run_id": "7ec1e9b8d99913176b1b41cd51ac681d65a49cf917c56ac02b1272082f4d0dcb",
+      "school": "northview",
+      "observed_at": "2026-12-20T23:01:39.322882+00:00",
+      "quality": "source_complete",
+      "rows": 17
+    },
+    {
       "path": "snapshots/2026-12-20/northview-7f6d9d17f0b2e577a334f94f454dffd10e4b8a6a2be275447a93ac50e18ecb79.json.gz",
       "run_id": "7f6d9d17f0b2e577a334f94f454dffd10e4b8a6a2be275447a93ac50e18ecb79",
       "school": "northview",
@@ -28739,11 +28755,13 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "complete",
+    "requests": 2,
+    "school": "northview",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-20T22:31:00.093810+00:00",
-    "last_source_attempt_at": "2026-12-20T20:01:06.787379+00:00",
+    "checked_at": "2026-12-20T23:02:09.845518+00:00",
+    "last_source_attempt_at": "2026-12-20T23:01:38.343604+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-20T20:01:07.381455+00:00",
       "diagnostics": {
@@ -28760,33 +28778,16 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-20T23:02:09.465971+00:00",
       "retry_after": "2026-12-20T23:01:07.381463+00:00",
       "review_required": false,
-      "strikes": 1
+      "strikes": 0
     },
-    "blocked_at": "2026-12-20T20:01:07.381455+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/schools/102378/northview-high-school/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "7cxs4gtQhxPfN1f9-qmtPbEezUAyOy7a9tc1UiFqrgagGNVTnfer7g=="
-      },
-      "response_kind": "human_verification",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-20T23:01:07.381463+00:00",
-    "review_required": false,
-    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-20T19:01:37.132550+00:00",
       "north_gwinnett": "2026-12-20T18:31:30.674430+00:00",
       "chattahoochee": "2026-12-20T19:31:10.270220+00:00",
-      "northview": "2026-12-20T18:01:46.019822+00:00"
+      "northview": "2026-12-20T23:01:39.064629+00:00"
     }
   }
 }
