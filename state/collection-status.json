@@ -1,11 +1,11 @@
 {
   "status": "complete",
   "requests": 3,
-  "school": "johns_creek",
+  "school": "chattahoochee",
   "error": null,
   "version": 1,
-  "checked_at": "2026-12-20T04:32:38.042338+00:00",
-  "last_source_attempt_at": "2026-12-20T04:31:35.898969+00:00",
+  "checked_at": "2026-12-20T05:02:38.372449+00:00",
+  "last_source_attempt_at": "2026-12-20T05:01:36.717061+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-19T15:01:38.522086+00:00",
     "diagnostics": {
