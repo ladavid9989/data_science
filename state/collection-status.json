@@ -1,9 +1,11 @@
 {
-  "status": "cooldown",
-  "requests": 0,
+  "status": "checkpointed",
+  "requests": 3,
+  "school": "north_gwinnett",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-21T06:01:50.059015+00:00",
-  "last_source_attempt_at": "2026-12-21T03:01:54.032895+00:00",
+  "checked_at": "2026-12-21T06:32:15.971171+00:00",
+  "last_source_attempt_at": "2026-12-21T06:31:14.767571+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-21T03:01:54.610445+00:00",
     "diagnostics": {
@@ -20,26 +22,9 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
+    "resolved_at": "2026-12-21T06:32:15.728327+00:00",
     "retry_after": "2026-12-21T06:01:54.610457+00:00",
     "review_required": false,
-    "strikes": 1
-  },
-  "blocked_at": "2026-12-21T03:01:54.610445+00:00",
-  "diagnostics": {
-    "base_wait_seconds": 10800,
-    "http_status": 403,
-    "request_path": "https://www.zillow.com/schools/102507/north-gwinnett-high-school/",
-    "response_headers": {
-      "Content-Type": "text/html",
-      "Server": "CloudFront",
-      "X-Amz-Cf-Id": "zDWkMS5WvjYtXtoQts1q3lI4qCaaGNNIkmRIOCjdluP17ES4b_Yk6w=="
-    },
-    "response_kind": "human_verification",
-    "retry_after_header": "",
-    "server_wait_seconds": null
-  },
-  "reason": "HTTP 403: source access stopped",
-  "retry_after": "2026-12-21T06:01:54.610457+00:00",
-  "review_required": false,
-  "strikes": 1
+    "strikes": 0
+  }
 }
