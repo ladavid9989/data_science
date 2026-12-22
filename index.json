@@ -29210,6 +29210,22 @@
       "rows": 0
     },
     {
+      "path": "snapshots/2026-12-22/johns_creek-a086a586af0990f9dee9d70f74509fcdffc81a7c9fa6a9a507f37e3b80fae398.json.gz",
+      "run_id": "a086a586af0990f9dee9d70f74509fcdffc81a7c9fa6a9a507f37e3b80fae398",
+      "school": "johns_creek",
+      "observed_at": "2026-12-22T01:01:18.411040+00:00",
+      "quality": "source_complete",
+      "rows": 11
+    },
+    {
+      "path": "snapshots/2026-12-22/johns_creek-cec7cd0e71c2ce851c4d210719be48e0b2fe2b722421e231a32cf5073ce3071f.json.gz",
+      "run_id": "cec7cd0e71c2ce851c4d210719be48e0b2fe2b722421e231a32cf5073ce3071f",
+      "school": "johns_creek",
+      "observed_at": "2026-12-22T01:02:14.578763+00:00",
+      "quality": "source_complete",
+      "rows": 13
+    },
+    {
       "path": "snapshots/2026-12-22/northview-74d6fdd4635ba275855dbd5299eacf06333b9a1335d5c60a94caa4674c234e58.json.gz",
       "run_id": "74d6fdd4635ba275855dbd5299eacf06333b9a1335d5c60a94caa4674c234e58",
       "school": "northview",
@@ -29219,12 +29235,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-22T00:56:18.289017+00:00",
+    "status": "complete",
+    "requests": 3,
+    "school": "johns_creek",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-22T00:33:24.101954+00:00",
-    "last_source_attempt_at": "2026-12-22T00:31:18.289017+00:00",
+    "checked_at": "2026-12-22T01:02:14.836624+00:00",
+    "last_source_attempt_at": "2026-12-22T01:01:13.139582+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-21T21:31:04.174338+00:00",
       "diagnostics": {
@@ -29247,7 +29264,7 @@
       "strikes": 0
     },
     "last_success_by_school": {
-      "johns_creek": "2026-12-21T20:31:56.733923+00:00",
+      "johns_creek": "2026-12-22T01:01:18.062313+00:00",
       "north_gwinnett": "2026-12-21T20:01:44.815785+00:00",
       "chattahoochee": "2026-12-21T21:02:07.580534+00:00",
       "northview": "2026-12-22T00:31:19.051362+00:00"
