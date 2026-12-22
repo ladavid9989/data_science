@@ -29442,6 +29442,14 @@
       "rows": 13
     },
     {
+      "path": "snapshots/2026-12-22/johns_creek-def3349f0aa07e23b6082d872f228f500bcef44da40c0d6ce34b8cef485f4a75.json.gz",
+      "run_id": "def3349f0aa07e23b6082d872f228f500bcef44da40c0d6ce34b8cef485f4a75",
+      "school": "johns_creek",
+      "observed_at": "2026-12-22T23:31:11.762436+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-22/johns_creek-ed91b14d971d709ebd538ff6f73c6a45ec0b5c25129505ff0a46e30d5e78cf27.json.gz",
       "run_id": "ed91b14d971d709ebd538ff6f73c6a45ec0b5c25129505ff0a46e30d5e78cf27",
       "school": "johns_creek",
@@ -29707,15 +29715,15 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 3,
-    "school": "north_gwinnett",
-    "error": null,
+    "status": "blocked",
+    "requests": 1,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-22T23:02:13.051459+00:00",
-    "last_source_attempt_at": "2026-12-22T23:01:11.606307+00:00",
+    "checked_at": "2026-12-22T23:31:12.033144+00:00",
+    "last_source_attempt_at": "2026-12-22T23:31:11.182546+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-22T07:01:20.354574+00:00",
+      "blocked_at": "2026-12-22T23:31:11.761185+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
@@ -29723,18 +29731,35 @@
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "N-eXZSAJ2BCN8yRCRFjzXUpJVxffJC3ZK9oP4X1MHP6IJFqmCMMPxw=="
+          "X-Amz-Cf-Id": "UkPSdjU8aXY2skJcrJeOG1tzNJ6bR-xO412W3jxKOdh8pAJ_xkcrFA=="
         },
-        "response_kind": "unspecified",
+        "response_kind": "human_verification",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "resolved_at": "2026-12-22T10:02:22.627334+00:00",
-      "retry_after": "2026-12-22T10:01:20.354587+00:00",
+      "retry_after": "2026-12-23T02:31:11.761191+00:00",
       "review_required": false,
-      "strikes": 0
+      "strikes": 1
     },
+    "blocked_at": "2026-12-22T23:31:11.761185+00:00",
+    "diagnostics": {
+      "base_wait_seconds": 10800,
+      "http_status": 403,
+      "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
+      "response_headers": {
+        "Content-Type": "text/html",
+        "Server": "CloudFront",
+        "X-Amz-Cf-Id": "UkPSdjU8aXY2skJcrJeOG1tzNJ6bR-xO412W3jxKOdh8pAJ_xkcrFA=="
+      },
+      "response_kind": "human_verification",
+      "retry_after_header": "",
+      "server_wait_seconds": null
+    },
+    "reason": "HTTP 403: source access stopped",
+    "retry_after": "2026-12-23T02:31:11.761191+00:00",
+    "review_required": false,
+    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-22T21:31:13.387966+00:00",
       "north_gwinnett": "2026-12-22T23:01:42.392119+00:00",
