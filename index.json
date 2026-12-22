@@ -29258,6 +29258,14 @@
       "rows": 11
     },
     {
+      "path": "snapshots/2026-12-22/johns_creek-74f9fe0d5bcf658363869588409343e71ed78e1b3c1fd1c3702d3f519d0a6453.json.gz",
+      "run_id": "74f9fe0d5bcf658363869588409343e71ed78e1b3c1fd1c3702d3f519d0a6453",
+      "school": "johns_creek",
+      "observed_at": "2026-12-22T07:01:20.360179+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-22/johns_creek-7998233b0b84ef7224e581a3fb4f57f819fa587eb1eb301570c0654a7dd132e0.json.gz",
       "run_id": "7998233b0b84ef7224e581a3fb4f57f819fa587eb1eb301570c0654a7dd132e0",
       "school": "johns_creek",
@@ -29363,34 +29371,51 @@
     }
   ],
   "collection_status": {
-    "status": "checkpointed",
-    "requests": 3,
-    "school": "north_gwinnett",
-    "error": null,
+    "status": "blocked",
+    "requests": 1,
+    "school": "johns_creek",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-22T06:32:25.764586+00:00",
-    "last_source_attempt_at": "2026-12-22T06:31:24.106036+00:00",
+    "checked_at": "2026-12-22T07:01:20.720251+00:00",
+    "last_source_attempt_at": "2026-12-22T07:01:19.564349+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-21T21:31:04.174338+00:00",
+      "blocked_at": "2026-12-22T07:01:20.354574+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/schools/102378/northview-high-school/",
+        "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
         "response_headers": {
           "Content-Type": "text/html",
           "Server": "CloudFront",
-          "X-Amz-Cf-Id": "4tO5QSA2CKNf0kbb7iihn8Fl6MdniDqt9EoMcvBhp6_JWhwTM7vnTg=="
+          "X-Amz-Cf-Id": "N-eXZSAJ2BCN8yRCRFjzXUpJVxffJC3ZK9oP4X1MHP6IJFqmCMMPxw=="
         },
-        "response_kind": "human_verification",
+        "response_kind": "unspecified",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "resolved_at": "2026-12-22T00:31:19.734932+00:00",
-      "retry_after": "2026-12-22T00:31:04.174350+00:00",
+      "retry_after": "2026-12-22T10:01:20.354587+00:00",
       "review_required": false,
-      "strikes": 0
+      "strikes": 1
     },
+    "blocked_at": "2026-12-22T07:01:20.354574+00:00",
+    "diagnostics": {
+      "base_wait_seconds": 10800,
+      "http_status": 403,
+      "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
+      "response_headers": {
+        "Content-Type": "text/html",
+        "Server": "CloudFront",
+        "X-Amz-Cf-Id": "N-eXZSAJ2BCN8yRCRFjzXUpJVxffJC3ZK9oP4X1MHP6IJFqmCMMPxw=="
+      },
+      "response_kind": "unspecified",
+      "retry_after_header": "",
+      "server_wait_seconds": null
+    },
+    "reason": "HTTP 403: source access stopped",
+    "retry_after": "2026-12-22T10:01:20.354587+00:00",
+    "review_required": false,
+    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-22T05:01:20.599900+00:00",
       "north_gwinnett": "2026-12-22T06:31:54.961462+00:00",
