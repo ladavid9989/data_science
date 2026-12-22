@@ -29250,6 +29250,14 @@
       "rows": 43
     },
     {
+      "path": "snapshots/2026-12-22/johns_creek-194a00aa6b3db8c79e20378957b877032c26932565db82b7b0808879b18fc672.json.gz",
+      "run_id": "194a00aa6b3db8c79e20378957b877032c26932565db82b7b0808879b18fc672",
+      "school": "johns_creek",
+      "observed_at": "2026-12-22T10:02:22.762196+00:00",
+      "quality": "source_complete",
+      "rows": 13
+    },
+    {
       "path": "snapshots/2026-12-22/johns_creek-428c5533f9fcd39a114ac3e1f35f35f3a489116473757807a43b167afd415647.json.gz",
       "run_id": "428c5533f9fcd39a114ac3e1f35f35f3a489116473757807a43b167afd415647",
       "school": "johns_creek",
@@ -29278,6 +29286,14 @@
       "run_id": "a086a586af0990f9dee9d70f74509fcdffc81a7c9fa6a9a507f37e3b80fae398",
       "school": "johns_creek",
       "observed_at": "2026-12-22T01:01:18.411040+00:00",
+      "quality": "source_complete",
+      "rows": 11
+    },
+    {
+      "path": "snapshots/2026-12-22/johns_creek-b8977228697d7e828bdffc17fedf3450616e5173e30ba2c8cf965ccc4226e701.json.gz",
+      "run_id": "b8977228697d7e828bdffc17fedf3450616e5173e30ba2c8cf965ccc4226e701",
+      "school": "johns_creek",
+      "observed_at": "2026-12-22T10:01:22.768968+00:00",
       "quality": "source_complete",
       "rows": 11
     },
@@ -29371,11 +29387,13 @@
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "complete",
+    "requests": 3,
+    "school": "johns_creek",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-22T09:31:15.090943+00:00",
-    "last_source_attempt_at": "2026-12-22T07:01:19.564349+00:00",
+    "checked_at": "2026-12-22T10:02:23.034422+00:00",
+    "last_source_attempt_at": "2026-12-22T10:01:21.631910+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-22T07:01:20.354574+00:00",
       "diagnostics": {
@@ -29392,30 +29410,13 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-22T10:02:22.627334+00:00",
       "retry_after": "2026-12-22T10:01:20.354587+00:00",
       "review_required": false,
-      "strikes": 1
+      "strikes": 0
     },
-    "blocked_at": "2026-12-22T07:01:20.354574+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "N-eXZSAJ2BCN8yRCRFjzXUpJVxffJC3ZK9oP4X1MHP6IJFqmCMMPxw=="
-      },
-      "response_kind": "unspecified",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-22T10:01:20.354587+00:00",
-    "review_required": false,
-    "strikes": 1,
     "last_success_by_school": {
-      "johns_creek": "2026-12-22T05:01:20.599900+00:00",
+      "johns_creek": "2026-12-22T10:01:22.493949+00:00",
       "north_gwinnett": "2026-12-22T06:31:54.961462+00:00",
       "chattahoochee": "2026-12-22T05:31:16.508784+00:00",
       "northview": "2026-12-22T06:01:13.976442+00:00"
