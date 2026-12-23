@@ -1,11 +1,11 @@
 {
   "status": "complete",
-  "requests": 3,
-  "school": "johns_creek",
+  "requests": 1,
+  "school": "northview",
   "error": null,
   "version": 1,
-  "checked_at": "2026-12-23T03:02:21.355180+00:00",
-  "last_source_attempt_at": "2026-12-23T03:01:19.983505+00:00",
+  "checked_at": "2026-12-23T03:31:41.354238+00:00",
+  "last_source_attempt_at": "2026-12-23T03:31:39.826412+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-22T23:31:11.761185+00:00",
     "diagnostics": {
