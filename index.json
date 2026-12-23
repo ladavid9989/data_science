@@ -29712,14 +29712,32 @@
       "observed_at": "2026-12-22T02:01:31.707186+00:00",
       "quality": "source_complete",
       "rows": 18
+    },
+    {
+      "path": "snapshots/2026-12-23/johns_creek-143c204e24d270695ad324f34744aba841dc0ef61c191cf82a8df9ee4fd1f6ff.json.gz",
+      "run_id": "143c204e24d270695ad324f34744aba841dc0ef61c191cf82a8df9ee4fd1f6ff",
+      "school": "johns_creek",
+      "observed_at": "2026-12-23T03:01:21.673629+00:00",
+      "quality": "source_complete",
+      "rows": 11
+    },
+    {
+      "path": "snapshots/2026-12-23/johns_creek-920451ec648e18bfb0e32e7e6cf0c4409d63240f74a533ea5bf7e67461d09415.json.gz",
+      "run_id": "920451ec648e18bfb0e32e7e6cf0c4409d63240f74a533ea5bf7e67461d09415",
+      "school": "johns_creek",
+      "observed_at": "2026-12-23T03:02:21.099280+00:00",
+      "quality": "source_complete",
+      "rows": 13
     }
   ],
   "collection_status": {
-    "status": "cooldown",
-    "requests": 0,
+    "status": "complete",
+    "requests": 3,
+    "school": "johns_creek",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-23T02:30:53.944510+00:00",
-    "last_source_attempt_at": "2026-12-22T23:31:11.182546+00:00",
+    "checked_at": "2026-12-23T03:02:21.355180+00:00",
+    "last_source_attempt_at": "2026-12-23T03:01:19.983505+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-22T23:31:11.761185+00:00",
       "diagnostics": {
@@ -29736,30 +29754,13 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
+      "resolved_at": "2026-12-23T03:02:20.973049+00:00",
       "retry_after": "2026-12-23T02:31:11.761191+00:00",
       "review_required": false,
-      "strikes": 1
+      "strikes": 0
     },
-    "blocked_at": "2026-12-22T23:31:11.761185+00:00",
-    "diagnostics": {
-      "base_wait_seconds": 10800,
-      "http_status": 403,
-      "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
-      "response_headers": {
-        "Content-Type": "text/html",
-        "Server": "CloudFront",
-        "X-Amz-Cf-Id": "UkPSdjU8aXY2skJcrJeOG1tzNJ6bR-xO412W3jxKOdh8pAJ_xkcrFA=="
-      },
-      "response_kind": "human_verification",
-      "retry_after_header": "",
-      "server_wait_seconds": null
-    },
-    "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-23T02:31:11.761191+00:00",
-    "review_required": false,
-    "strikes": 1,
     "last_success_by_school": {
-      "johns_creek": "2026-12-22T21:31:13.387966+00:00",
+      "johns_creek": "2026-12-23T03:01:21.365185+00:00",
       "north_gwinnett": "2026-12-22T23:01:42.392119+00:00",
       "chattahoochee": "2026-12-22T22:01:48.352814+00:00",
       "northview": "2026-12-22T22:31:15.476816+00:00"
