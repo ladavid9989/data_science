@@ -1,13 +1,13 @@
 {
-  "status": "complete",
-  "requests": 3,
-  "school": "north_gwinnett",
-  "error": null,
+  "status": "blocked",
+  "requests": 1,
+  "school": "johns_creek",
+  "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2026-12-23T08:02:08.043129+00:00",
-  "last_source_attempt_at": "2026-12-23T08:01:06.749990+00:00",
+  "checked_at": "2026-12-23T08:31:18.954682+00:00",
+  "last_source_attempt_at": "2026-12-23T08:31:18.040383+00:00",
   "last_access_failure": {
-    "blocked_at": "2026-12-22T23:31:11.761185+00:00",
+    "blocked_at": "2026-12-23T08:31:18.680328+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -15,16 +15,33 @@
       "response_headers": {
         "Content-Type": "text/html",
         "Server": "CloudFront",
-        "X-Amz-Cf-Id": "UkPSdjU8aXY2skJcrJeOG1tzNJ6bR-xO412W3jxKOdh8pAJ_xkcrFA=="
+        "X-Amz-Cf-Id": "WDh07YizqxP6k-vhuAjbr5g7idI-n8w_PiIrvXjGbuf81v2jrLqvfQ=="
       },
       "response_kind": "human_verification",
       "retry_after_header": "",
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "resolved_at": "2026-12-23T03:02:20.973049+00:00",
-    "retry_after": "2026-12-23T02:31:11.761191+00:00",
+    "retry_after": "2026-12-23T11:31:18.680345+00:00",
     "review_required": false,
-    "strikes": 0
-  }
+    "strikes": 1
+  },
+  "blocked_at": "2026-12-23T08:31:18.680328+00:00",
+  "diagnostics": {
+    "base_wait_seconds": 10800,
+    "http_status": 403,
+    "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
+    "response_headers": {
+      "Content-Type": "text/html",
+      "Server": "CloudFront",
+      "X-Amz-Cf-Id": "WDh07YizqxP6k-vhuAjbr5g7idI-n8w_PiIrvXjGbuf81v2jrLqvfQ=="
+    },
+    "response_kind": "human_verification",
+    "retry_after_header": "",
+    "server_wait_seconds": null
+  },
+  "reason": "HTTP 403: source access stopped",
+  "retry_after": "2026-12-23T11:31:18.680345+00:00",
+  "review_required": false,
+  "strikes": 1
 }
