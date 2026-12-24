@@ -30522,6 +30522,14 @@
       "rows": 77
     },
     {
+      "path": "snapshots/2026-12-24/north_gwinnett-59f76f5991a0a9c51290ffc9531875808890ee54aff2dc081fe484919b657802.json.gz",
+      "run_id": "59f76f5991a0a9c51290ffc9531875808890ee54aff2dc081fe484919b657802",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-24T22:32:21.413131+00:00",
+      "quality": "source_complete",
+      "rows": 77
+    },
+    {
       "path": "snapshots/2026-12-24/north_gwinnett-648980b74f52823d59bc0ea544c2a2be3eff719048e34b0f3dc6224992df7929.json.gz",
       "run_id": "648980b74f52823d59bc0ea544c2a2be3eff719048e34b0f3dc6224992df7929",
       "school": "north_gwinnett",
@@ -30534,6 +30542,14 @@
       "run_id": "6d1e35da502e27d81a8504af889d5608686d6752ef09050dd8952ed455485c3d",
       "school": "north_gwinnett",
       "observed_at": "2026-12-24T16:31:53.369751+00:00",
+      "quality": "source_complete",
+      "rows": 76
+    },
+    {
+      "path": "snapshots/2026-12-24/north_gwinnett-75bc1becaf9d44e99d495f964e2df95b6fa6995b5443871d64d573718c2a776c.json.gz",
+      "run_id": "75bc1becaf9d44e99d495f964e2df95b6fa6995b5443871d64d573718c2a776c",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-24T22:31:51.454670+00:00",
       "quality": "source_complete",
       "rows": 76
     },
@@ -30716,12 +30732,12 @@
   ],
   "collection_status": {
     "status": "complete",
-    "requests": 1,
-    "school": "northview",
+    "requests": 3,
+    "school": "north_gwinnett",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-24T22:01:15.561286+00:00",
-    "last_source_attempt_at": "2026-12-24T22:01:14.223959+00:00",
+    "checked_at": "2026-12-24T22:32:21.679984+00:00",
+    "last_source_attempt_at": "2026-12-24T22:31:20.251696+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -30745,7 +30761,7 @@
     },
     "last_success_by_school": {
       "johns_creek": "2026-12-24T21:01:16.442037+00:00",
-      "north_gwinnett": "2026-12-24T20:31:49.689443+00:00",
+      "north_gwinnett": "2026-12-24T22:31:51.172285+00:00",
       "chattahoochee": "2026-12-24T21:31:17.219603+00:00",
       "northview": "2026-12-24T22:01:15.041647+00:00"
     }

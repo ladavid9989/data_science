@@ -1,11 +1,11 @@
 {
   "status": "complete",
-  "requests": 1,
-  "school": "northview",
+  "requests": 3,
+  "school": "north_gwinnett",
   "error": null,
   "version": 1,
-  "checked_at": "2026-12-24T22:01:15.561286+00:00",
-  "last_source_attempt_at": "2026-12-24T22:01:14.223959+00:00",
+  "checked_at": "2026-12-24T22:32:21.679984+00:00",
+  "last_source_attempt_at": "2026-12-24T22:31:20.251696+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-23T08:31:18.680328+00:00",
     "diagnostics": {
