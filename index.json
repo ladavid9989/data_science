@@ -30170,6 +30170,14 @@
       "rows": 18
     },
     {
+      "path": "snapshots/2026-12-24/north_gwinnett-3bf58a0520406ab798f9a38e2c9faa1a3e66da2041a24052ba45273c4245bb31.json.gz",
+      "run_id": "3bf58a0520406ab798f9a38e2c9faa1a3e66da2041a24052ba45273c4245bb31",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-24T00:31:51.072618+00:00",
+      "quality": "source_complete",
+      "rows": 76
+    },
+    {
       "path": "snapshots/2026-12-24/northview-16e42ddec96b8dc45edb2d8b489d99b7134ab4393d1ba9d3097d4aea3d2db69d.json.gz",
       "run_id": "16e42ddec96b8dc45edb2d8b489d99b7134ab4393d1ba9d3097d4aea3d2db69d",
       "school": "northview",
@@ -30180,12 +30188,12 @@
   ],
   "collection_status": {
     "status": "complete",
-    "requests": 1,
-    "school": "northview",
+    "requests": 2,
+    "school": "north_gwinnett",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-24T00:01:54.995598+00:00",
-    "last_source_attempt_at": "2026-12-24T00:01:53.382814+00:00",
+    "checked_at": "2026-12-24T00:31:51.629805+00:00",
+    "last_source_attempt_at": "2026-12-24T00:31:19.778739+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -30209,7 +30217,7 @@
     },
     "last_success_by_school": {
       "johns_creek": "2026-12-23T23:01:10.123339+00:00",
-      "north_gwinnett": "2026-12-23T22:32:01.776307+00:00",
+      "north_gwinnett": "2026-12-24T00:31:50.780766+00:00",
       "chattahoochee": "2026-12-23T23:31:53.033109+00:00",
       "northview": "2026-12-24T00:01:54.191526+00:00"
     }
