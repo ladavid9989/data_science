@@ -1,10 +1,11 @@
 {
-  "status": "interval_wait",
-  "requests": 0,
-  "next_batch_at": "2026-12-24T15:56:25.285930+00:00",
+  "status": "complete",
+  "requests": 1,
+  "school": "northview",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-24T15:42:38.613608+00:00",
-  "last_source_attempt_at": "2026-12-24T15:31:25.285930+00:00",
+  "checked_at": "2026-12-24T16:01:38.301331+00:00",
+  "last_source_attempt_at": "2026-12-24T16:01:36.562963+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-23T08:31:18.680328+00:00",
     "diagnostics": {
