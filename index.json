@@ -30762,6 +30762,14 @@
       "rows": 42
     },
     {
+      "path": "snapshots/2026-12-25/chattahoochee-1fede8d98bee4f8ef762b3c25d3780addb9bae7e2300f5365869488f1604b60f.json.gz",
+      "run_id": "1fede8d98bee4f8ef762b3c25d3780addb9bae7e2300f5365869488f1604b60f",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-25T19:31:29.964139+00:00",
+      "quality": "source_complete",
+      "rows": 41
+    },
+    {
       "path": "snapshots/2026-12-25/chattahoochee-285f787050dd9374b1fa0ddc3b0ce5da1c64e80dc18a157cbfa5965e904c23d7.json.gz",
       "run_id": "285f787050dd9374b1fa0ddc3b0ce5da1c64e80dc18a157cbfa5965e904c23d7",
       "school": "chattahoochee",
@@ -30824,6 +30832,14 @@
       "observed_at": "2026-12-25T11:31:18.398265+00:00",
       "quality": "source_complete",
       "rows": 41
+    },
+    {
+      "path": "snapshots/2026-12-25/chattahoochee-a3e762079df9339d410f94c2318087769bc77e8255e68c535e3bc0fa10f14482.json.gz",
+      "run_id": "a3e762079df9339d410f94c2318087769bc77e8255e68c535e3bc0fa10f14482",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-25T19:32:30.182214+00:00",
+      "quality": "source_complete",
+      "rows": 43
     },
     {
       "path": "snapshots/2026-12-25/chattahoochee-a632468c022d36876595a969b0bca780e69c17d8e0bbf7250174a22666d011b5.json.gz",
@@ -31204,12 +31220,12 @@
   ],
   "collection_status": {
     "status": "complete",
-    "requests": 2,
-    "school": "johns_creek",
+    "requests": 3,
+    "school": "chattahoochee",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-25T19:01:59.726342+00:00",
-    "last_source_attempt_at": "2026-12-25T19:01:27.507459+00:00",
+    "checked_at": "2026-12-25T19:32:30.460777+00:00",
+    "last_source_attempt_at": "2026-12-25T19:31:28.795296+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -31234,7 +31250,7 @@
     "last_success_by_school": {
       "johns_creek": "2026-12-25T19:01:28.792393+00:00",
       "north_gwinnett": "2026-12-25T18:31:49.832047+00:00",
-      "chattahoochee": "2026-12-25T17:31:20.223215+00:00",
+      "chattahoochee": "2026-12-25T19:31:29.680062+00:00",
       "northview": "2026-12-25T18:01:27.769348+00:00"
     }
   }
