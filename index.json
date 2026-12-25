@@ -30754,6 +30754,14 @@
       "rows": 19
     },
     {
+      "path": "snapshots/2026-12-25/johns_creek-a74f9cb7f1b03df24c0b2bf9252f4e415e8f5d6b50d767ba93007f66be1c8bb3.json.gz",
+      "run_id": "a74f9cb7f1b03df24c0b2bf9252f4e415e8f5d6b50d767ba93007f66be1c8bb3",
+      "school": "johns_creek",
+      "observed_at": "2026-12-25T01:01:58.823501+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-25/north_gwinnett-a1e5d819e28598072ff59bff333e971e877f87368476cb0fe4655878c8ae0934.json.gz",
       "run_id": "a1e5d819e28598072ff59bff333e971e877f87368476cb0fe4655878c8ae0934",
       "school": "north_gwinnett",
@@ -30771,13 +30779,13 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 2,
-    "school": "north_gwinnett",
-    "error": null,
+    "status": "error",
+    "requests": 1,
+    "school": "johns_creek",
+    "error": "The read operation timed out",
     "version": 1,
-    "checked_at": "2026-12-25T00:32:01.555241+00:00",
-    "last_source_attempt_at": "2026-12-25T00:31:29.845841+00:00",
+    "checked_at": "2026-12-25T01:01:59.095812+00:00",
+    "last_source_attempt_at": "2026-12-25T01:01:28.107538+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
