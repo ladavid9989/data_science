@@ -31434,10 +31434,26 @@
       "rows": 10
     },
     {
+      "path": "snapshots/2026-12-26/johns_creek-3101c76ba124f9463ea9f703b48b67e1ccea9054247bf8acac038c17c8eac5dc.json.gz",
+      "run_id": "3101c76ba124f9463ea9f703b48b67e1ccea9054247bf8acac038c17c8eac5dc",
+      "school": "johns_creek",
+      "observed_at": "2026-12-26T15:02:28.720850+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-12-26/johns_creek-365d37cc1a3961ad575b94d36bb5aaf9ebd424e9ff64c829be9b9b35dac3bc12.json.gz",
       "run_id": "365d37cc1a3961ad575b94d36bb5aaf9ebd424e9ff64c829be9b9b35dac3bc12",
       "school": "johns_creek",
       "observed_at": "2026-12-26T01:01:31.449464+00:00",
+      "quality": "source_complete",
+      "rows": 10
+    },
+    {
+      "path": "snapshots/2026-12-26/johns_creek-3b34185cb127f88f2df1d49697ffcbbc97a5a48735f1fc2a0af22be6eec98143.json.gz",
+      "run_id": "3b34185cb127f88f2df1d49697ffcbbc97a5a48735f1fc2a0af22be6eec98143",
+      "school": "johns_creek",
+      "observed_at": "2026-12-26T15:01:28.596931+00:00",
       "quality": "source_complete",
       "rows": 10
     },
@@ -31661,11 +31677,11 @@
   "collection_status": {
     "status": "complete",
     "requests": 3,
-    "school": "north_gwinnett",
+    "school": "johns_creek",
     "error": null,
     "version": 1,
-    "checked_at": "2026-12-26T14:32:15.738979+00:00",
-    "last_source_attempt_at": "2026-12-26T14:31:13.842820+00:00",
+    "checked_at": "2026-12-26T15:02:28.993712+00:00",
+    "last_source_attempt_at": "2026-12-26T15:01:27.399928+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -31688,7 +31704,7 @@
       "strikes": 0
     },
     "last_success_by_school": {
-      "johns_creek": "2026-12-26T13:01:24.503034+00:00",
+      "johns_creek": "2026-12-26T15:01:28.322123+00:00",
       "north_gwinnett": "2026-12-26T14:31:44.967403+00:00",
       "chattahoochee": "2026-12-26T13:31:59.975064+00:00",
       "northview": "2026-12-26T14:01:23.891064+00:00"
