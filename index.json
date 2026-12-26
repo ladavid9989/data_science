@@ -31643,12 +31643,11 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 1,
-    "school": "northview",
-    "error": null,
+    "status": "interval_wait",
+    "requests": 0,
+    "next_batch_at": "2026-12-26T14:26:22.776662+00:00",
     "version": 1,
-    "checked_at": "2026-12-26T14:01:24.655164+00:00",
+    "checked_at": "2026-12-26T14:14:38.910197+00:00",
     "last_source_attempt_at": "2026-12-26T14:01:22.776662+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
