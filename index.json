@@ -31450,6 +31450,14 @@
       "rows": 42
     },
     {
+      "path": "snapshots/2026-12-26/johns_creek-0b446ed8a69b22efe02a1f895228faa55365958530f97e4eb8f092ba1f5ee558.json.gz",
+      "run_id": "0b446ed8a69b22efe02a1f895228faa55365958530f97e4eb8f092ba1f5ee558",
+      "school": "johns_creek",
+      "observed_at": "2026-12-26T19:02:35.956003+00:00",
+      "quality": "source_complete",
+      "rows": 12
+    },
+    {
       "path": "snapshots/2026-12-26/johns_creek-170744a5114e676fc900e1c5cdc4a84c78ba92a9742eda79efa9c8b881710dad.json.gz",
       "run_id": "170744a5114e676fc900e1c5cdc4a84c78ba92a9742eda79efa9c8b881710dad",
       "school": "johns_creek",
@@ -31494,6 +31502,14 @@
       "run_id": "3b34185cb127f88f2df1d49697ffcbbc97a5a48735f1fc2a0af22be6eec98143",
       "school": "johns_creek",
       "observed_at": "2026-12-26T15:01:28.596931+00:00",
+      "quality": "source_complete",
+      "rows": 10
+    },
+    {
+      "path": "snapshots/2026-12-26/johns_creek-4a5fad230c68e199bee645cab15e9b44ecc939d682ed6b8e105f78d0cf162504.json.gz",
+      "run_id": "4a5fad230c68e199bee645cab15e9b44ecc939d682ed6b8e105f78d0cf162504",
+      "school": "johns_creek",
+      "observed_at": "2026-12-26T19:01:35.975830+00:00",
       "quality": "source_complete",
       "rows": 10
     },
@@ -31763,12 +31779,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-26T18:56:35.623758+00:00",
+    "status": "complete",
+    "requests": 3,
+    "school": "johns_creek",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-26T18:53:06.823517+00:00",
-    "last_source_attempt_at": "2026-12-26T18:31:35.623758+00:00",
+    "checked_at": "2026-12-26T19:02:36.318476+00:00",
+    "last_source_attempt_at": "2026-12-26T19:01:34.218204+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -31791,7 +31808,7 @@
       "strikes": 0
     },
     "last_success_by_school": {
-      "johns_creek": "2026-12-26T17:01:21.012343+00:00",
+      "johns_creek": "2026-12-26T19:01:35.607612+00:00",
       "north_gwinnett": "2026-12-26T18:32:06.580204+00:00",
       "chattahoochee": "2026-12-26T17:32:02.399405+00:00",
       "northview": "2026-12-26T18:01:32.896420+00:00"
