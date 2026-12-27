@@ -1,9 +1,11 @@
 {
-  "status": "daily_budget_wait",
-  "requests": 0,
+  "status": "complete",
+  "requests": 3,
+  "school": "chattahoochee",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-27T04:31:18.541247+00:00",
-  "last_source_attempt_at": "2026-12-27T03:31:30.228561+00:00",
+  "checked_at": "2026-12-27T05:02:26.467239+00:00",
+  "last_source_attempt_at": "2026-12-27T05:01:24.916606+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-23T08:31:18.680328+00:00",
     "diagnostics": {
