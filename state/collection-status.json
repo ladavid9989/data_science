@@ -1,10 +1,11 @@
 {
-  "status": "interval_wait",
-  "requests": 0,
-  "next_batch_at": "2026-12-27T16:26:41.039619+00:00",
+  "status": "checkpointed",
+  "requests": 3,
+  "school": "chattahoochee",
+  "error": null,
   "version": 1,
-  "checked_at": "2026-12-27T16:09:56.109191+00:00",
-  "last_source_attempt_at": "2026-12-27T16:01:41.039619+00:00",
+  "checked_at": "2026-12-27T16:32:12.945733+00:00",
+  "last_source_attempt_at": "2026-12-27T16:31:11.640800+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-23T08:31:18.680328+00:00",
     "diagnostics": {
