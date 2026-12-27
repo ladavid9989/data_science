@@ -1,11 +1,11 @@
 {
   "status": "complete",
-  "requests": 3,
-  "school": "chattahoochee",
+  "requests": 2,
+  "school": "north_gwinnett",
   "error": null,
   "version": 1,
-  "checked_at": "2026-12-27T05:02:26.467239+00:00",
-  "last_source_attempt_at": "2026-12-27T05:01:24.916606+00:00",
+  "checked_at": "2026-12-27T05:31:52.954932+00:00",
+  "last_source_attempt_at": "2026-12-27T05:31:20.755922+00:00",
   "last_access_failure": {
     "blocked_at": "2026-12-23T08:31:18.680328+00:00",
     "diagnostics": {
