@@ -32482,6 +32482,22 @@
       "rows": 42
     },
     {
+      "path": "snapshots/2026-12-28/chattahoochee-30a1af3410cd11da145508667293a1c29127c8cfc3ea597a182afe0ce48b7391.json.gz",
+      "run_id": "30a1af3410cd11da145508667293a1c29127c8cfc3ea597a182afe0ce48b7391",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-28T18:02:00.502361+00:00",
+      "quality": "source_complete",
+      "rows": 42
+    },
+    {
+      "path": "snapshots/2026-12-28/chattahoochee-4bd21abe5feef3084380cef2234a4ecaebb117bffea9407ef4d7e6a2b33eb7ee.json.gz",
+      "run_id": "4bd21abe5feef3084380cef2234a4ecaebb117bffea9407ef4d7e6a2b33eb7ee",
+      "school": "chattahoochee",
+      "observed_at": "2026-12-28T18:02:30.667029+00:00",
+      "quality": "source_complete",
+      "rows": 43
+    },
+    {
       "path": "snapshots/2026-12-28/chattahoochee-67748a6075ebb815e49735c12ff6a7f64dec58f630b4ac796d9d507ae91eb059.json.gz",
       "run_id": "67748a6075ebb815e49735c12ff6a7f64dec58f630b4ac796d9d507ae91eb059",
       "school": "chattahoochee",
@@ -32851,12 +32867,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-28T17:56:22.420372+00:00",
+    "status": "checkpointed",
+    "requests": 3,
+    "school": "chattahoochee",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-28T17:47:05.653875+00:00",
-    "last_source_attempt_at": "2026-12-28T17:31:22.420372+00:00",
+    "checked_at": "2026-12-28T18:02:30.954707+00:00",
+    "last_source_attempt_at": "2026-12-28T18:01:29.323187+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -32881,7 +32898,7 @@
     "last_success_by_school": {
       "johns_creek": "2026-12-28T17:31:23.568575+00:00",
       "north_gwinnett": "2026-12-28T17:02:10.557075+00:00",
-      "chattahoochee": "2026-12-28T16:02:09.147135+00:00",
+      "chattahoochee": "2026-12-28T18:02:00.216721+00:00",
       "northview": "2026-12-28T16:31:21.208528+00:00"
     }
   }
