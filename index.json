@@ -33026,6 +33026,22 @@
       "rows": 10
     },
     {
+      "path": "snapshots/2026-12-29/north_gwinnett-b0b2ad408e0013ff996007b7d200d7d0a28b5613abdb3da7aa15b795d7c4baa3.json.gz",
+      "run_id": "b0b2ad408e0013ff996007b7d200d7d0a28b5613abdb3da7aa15b795d7c4baa3",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-29T01:32:19.496781+00:00",
+      "quality": "source_complete",
+      "rows": 76
+    },
+    {
+      "path": "snapshots/2026-12-29/north_gwinnett-e136315b33eba40134d0315a85d049ea0be51c9f6d66569478bf4ec42bc6f34e.json.gz",
+      "run_id": "e136315b33eba40134d0315a85d049ea0be51c9f6d66569478bf4ec42bc6f34e",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-29T01:31:49.276483+00:00",
+      "quality": "source_complete",
+      "rows": 75
+    },
+    {
       "path": "snapshots/2026-12-29/northview-56b80fefaaa4b3a6da38ea12d89b37f61c9020cb72c03fbf25398dadf6f334ae.json.gz",
       "run_id": "56b80fefaaa4b3a6da38ea12d89b37f61c9020cb72c03fbf25398dadf6f334ae",
       "school": "northview",
@@ -33035,12 +33051,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-29T01:26:32.439663+00:00",
+    "status": "complete",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-29T01:17:56.493109+00:00",
-    "last_source_attempt_at": "2026-12-29T01:01:32.439663+00:00",
+    "checked_at": "2026-12-29T01:32:19.819643+00:00",
+    "last_source_attempt_at": "2026-12-29T01:31:17.861028+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -33064,7 +33081,7 @@
     },
     "last_success_by_school": {
       "johns_creek": "2026-12-29T00:01:33.138916+00:00",
-      "north_gwinnett": "2026-12-28T23:31:55.925666+00:00",
+      "north_gwinnett": "2026-12-29T01:31:48.940234+00:00",
       "chattahoochee": "2026-12-29T00:32:03.369478+00:00",
       "northview": "2026-12-29T01:01:33.481927+00:00"
     }
