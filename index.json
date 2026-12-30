@@ -33762,6 +33762,22 @@
       "rows": 74
     },
     {
+      "path": "snapshots/2026-12-30/north_gwinnett-c5f0ced4f94e0fe38e6d0800ad2a7e1ad99747ecc2c22ad18c86ed5909a0c444.json.gz",
+      "run_id": "c5f0ced4f94e0fe38e6d0800ad2a7e1ad99747ecc2c22ad18c86ed5909a0c444",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-30T11:03:03.562691+00:00",
+      "quality": "source_complete",
+      "rows": 73
+    },
+    {
+      "path": "snapshots/2026-12-30/north_gwinnett-db46d8afeccd5b498ae28f5aec8e8add9b662b9a9c2bc0ab0e76d7144be81c0a.json.gz",
+      "run_id": "db46d8afeccd5b498ae28f5aec8e8add9b662b9a9c2bc0ab0e76d7144be81c0a",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-30T11:02:33.300856+00:00",
+      "quality": "source_complete",
+      "rows": 73
+    },
+    {
       "path": "snapshots/2026-12-30/north_gwinnett-fc696de0c4e408e1bab5532a223c4bfae58e8e6c350bee364d28127c819e0174.json.gz",
       "run_id": "fc696de0c4e408e1bab5532a223c4bfae58e8e6c350bee364d28127c819e0174",
       "school": "north_gwinnett",
@@ -33811,12 +33827,13 @@
     }
   ],
   "collection_status": {
-    "status": "interval_wait",
-    "requests": 0,
-    "next_batch_at": "2026-12-30T10:56:24.108143+00:00",
+    "status": "complete",
+    "requests": 3,
+    "school": "north_gwinnett",
+    "error": null,
     "version": 1,
-    "checked_at": "2026-12-30T10:43:30.015356+00:00",
-    "last_source_attempt_at": "2026-12-30T10:31:24.108143+00:00",
+    "checked_at": "2026-12-30T11:03:03.845456+00:00",
+    "last_source_attempt_at": "2026-12-30T11:02:02.117877+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
       "diagnostics": {
@@ -33840,7 +33857,7 @@
     },
     "last_success_by_school": {
       "johns_creek": "2026-12-30T09:31:32.287363+00:00",
-      "north_gwinnett": "2026-12-30T09:02:06.873346+00:00",
+      "north_gwinnett": "2026-12-30T11:02:33.007466+00:00",
       "chattahoochee": "2026-12-30T10:01:24.476437+00:00",
       "northview": "2026-12-30T10:31:25.201608+00:00"
     }
