@@ -34258,6 +34258,14 @@
       "rows": 72
     },
     {
+      "path": "snapshots/2026-12-31/north_gwinnett-59fbed72763bd68c7deeb21bc5eb7697e4d915acdcd9d0981e8cc620cf843dcd.json.gz",
+      "run_id": "59fbed72763bd68c7deeb21bc5eb7697e4d915acdcd9d0981e8cc620cf843dcd",
+      "school": "north_gwinnett",
+      "observed_at": "2026-12-31T07:31:31.930838+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2026-12-31/north_gwinnett-93b58ad91c1cd3bc9ad17e2c3285b2a61d3fab92ab1117df07975da509a43b0a.json.gz",
       "run_id": "93b58ad91c1cd3bc9ad17e2c3285b2a61d3fab92ab1117df07975da509a43b0a",
       "school": "north_gwinnett",
@@ -34323,34 +34331,49 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
+    "status": "blocked",
     "requests": 1,
-    "school": "northview",
-    "error": null,
+    "school": "north_gwinnett",
+    "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-31T07:01:34.706051+00:00",
-    "last_source_attempt_at": "2026-12-31T07:01:33.082440+00:00",
+    "checked_at": "2026-12-31T07:31:32.043577+00:00",
+    "last_source_attempt_at": "2026-12-31T07:31:31.274179+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-23T08:31:18.680328+00:00",
+      "blocked_at": "2026-12-31T07:31:31.928621+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
-        "request_path": "https://www.zillow.com/schools/164559/johns-creek-high-school/",
+        "request_path": "https://gis3.gwinnettcounty.com/mapvis/rest/services/GISDataBrowser/GC_Main/MapServer/26/query",
         "response_headers": {
           "Content-Type": "text/html",
-          "Server": "CloudFront",
-          "X-Amz-Cf-Id": "WDh07YizqxP6k-vhuAjbr5g7idI-n8w_PiIrvXjGbuf81v2jrLqvfQ=="
+          "Server": "Microsoft-IIS/10.0"
         },
-        "response_kind": "human_verification",
+        "response_kind": "access_denied",
         "retry_after_header": "",
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "resolved_at": "2026-12-23T11:32:21.749488+00:00",
-      "retry_after": "2026-12-23T11:31:18.680345+00:00",
+      "retry_after": "2026-12-31T10:31:31.928635+00:00",
       "review_required": false,
-      "strikes": 0
+      "strikes": 1
     },
+    "blocked_at": "2026-12-31T07:31:31.928621+00:00",
+    "diagnostics": {
+      "base_wait_seconds": 10800,
+      "http_status": 403,
+      "request_path": "https://gis3.gwinnettcounty.com/mapvis/rest/services/GISDataBrowser/GC_Main/MapServer/26/query",
+      "response_headers": {
+        "Content-Type": "text/html",
+        "Server": "Microsoft-IIS/10.0"
+      },
+      "response_kind": "access_denied",
+      "retry_after_header": "",
+      "server_wait_seconds": null
+    },
+    "reason": "HTTP 403: source access stopped",
+    "retry_after": "2026-12-31T10:31:31.928635+00:00",
+    "review_required": false,
+    "strikes": 1,
     "last_success_by_school": {
       "johns_creek": "2026-12-31T06:01:31.610350+00:00",
       "north_gwinnett": "2026-12-31T05:32:45.077567+00:00",
