@@ -34251,12 +34251,11 @@
     }
   ],
   "collection_status": {
-    "status": "complete",
-    "requests": 1,
-    "school": "johns_creek",
-    "error": null,
+    "status": "interval_wait",
+    "requests": 0,
+    "next_batch_at": "2026-12-31T03:56:52.901469+00:00",
     "version": 1,
-    "checked_at": "2026-12-31T03:31:54.994518+00:00",
+    "checked_at": "2026-12-31T03:54:24.927578+00:00",
     "last_source_attempt_at": "2026-12-31T03:31:52.901469+00:00",
     "last_access_failure": {
       "blocked_at": "2026-12-23T08:31:18.680328+00:00",
