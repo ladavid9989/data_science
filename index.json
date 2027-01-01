@@ -34354,6 +34354,14 @@
       "rows": 0
     },
     {
+      "path": "snapshots/2027-01-01/north_gwinnett-356eca3c687e2d4d402ea7bc5358c506193ec70eabc83a8c04ac5ede5b5b2e36.json.gz",
+      "run_id": "356eca3c687e2d4d402ea7bc5358c506193ec70eabc83a8c04ac5ede5b5b2e36",
+      "school": "north_gwinnett",
+      "observed_at": "2027-01-01T22:54:16.970006+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2027-01-01/north_gwinnett-4ef036438cc826f9545223e7c457633b6bfa3e588db308a8c6a4156d8e3d223f.json.gz",
       "run_id": "4ef036438cc826f9545223e7c457633b6bfa3e588db308a8c6a4156d8e3d223f",
       "school": "north_gwinnett",
@@ -34384,10 +34392,10 @@
     "school": "north_gwinnett",
     "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2027-01-01T17:23:18.389377+00:00",
-    "last_source_attempt_at": "2027-01-01T17:23:17.769102+00:00",
+    "checked_at": "2027-01-01T22:54:17.077884+00:00",
+    "last_source_attempt_at": "2027-01-01T22:54:16.491282+00:00",
     "last_access_failure": {
-      "blocked_at": "2027-01-01T17:23:18.263430+00:00",
+      "blocked_at": "2027-01-01T22:54:16.967682+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
@@ -34401,11 +34409,11 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2027-01-01T20:23:18.263444+00:00",
+      "retry_after": "2027-01-02T01:54:16.967694+00:00",
       "review_required": true,
-      "strikes": 6
+      "strikes": 7
     },
-    "blocked_at": "2027-01-01T17:23:18.263430+00:00",
+    "blocked_at": "2027-01-01T22:54:16.967682+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -34419,9 +34427,9 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2027-01-01T20:23:18.263444+00:00",
+    "retry_after": "2027-01-02T01:54:16.967694+00:00",
     "review_required": true,
-    "strikes": 6,
+    "strikes": 7,
     "last_success_by_school": {
       "johns_creek": "2026-12-31T06:01:31.610350+00:00",
       "north_gwinnett": "2026-12-31T05:32:45.077567+00:00",
