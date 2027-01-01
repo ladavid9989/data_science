@@ -34346,10 +34346,26 @@
       "rows": 18
     },
     {
+      "path": "snapshots/2027-01-01/north_gwinnett-1a89763571fef6eb4a9d92507aaf93ca902db7c633c5db735c0d9bae2332901b.json.gz",
+      "run_id": "1a89763571fef6eb4a9d92507aaf93ca902db7c633c5db735c0d9bae2332901b",
+      "school": "north_gwinnett",
+      "observed_at": "2027-01-01T08:55:43.169734+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
       "path": "snapshots/2027-01-01/north_gwinnett-4ef036438cc826f9545223e7c457633b6bfa3e588db308a8c6a4156d8e3d223f.json.gz",
       "run_id": "4ef036438cc826f9545223e7c457633b6bfa3e588db308a8c6a4156d8e3d223f",
       "school": "north_gwinnett",
       "observed_at": "2027-01-01T01:25:27.658616+00:00",
+      "quality": "failed",
+      "rows": 0
+    },
+    {
+      "path": "snapshots/2027-01-01/north_gwinnett-eb304149c7f72648d9cf1ad5ad5f3c1fac3eacdd1dc4dbddb14b76662c277e49.json.gz",
+      "run_id": "eb304149c7f72648d9cf1ad5ad5f3c1fac3eacdd1dc4dbddb14b76662c277e49",
+      "school": "north_gwinnett",
+      "observed_at": "2027-01-01T08:55:43.530689+00:00",
       "quality": "failed",
       "rows": 0
     }
@@ -34360,10 +34376,10 @@
     "school": "north_gwinnett",
     "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2027-01-01T01:25:27.732694+00:00",
-    "last_source_attempt_at": "2027-01-01T01:25:27.327499+00:00",
+    "checked_at": "2027-01-01T08:55:43.635831+00:00",
+    "last_source_attempt_at": "2027-01-01T08:55:43.114952+00:00",
     "last_access_failure": {
-      "blocked_at": "2027-01-01T01:25:27.656727+00:00",
+      "blocked_at": "2027-01-01T08:55:43.527657+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
@@ -34377,11 +34393,11 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2027-01-01T04:25:27.656744+00:00",
+      "retry_after": "2027-01-01T11:55:43.527711+00:00",
       "review_required": true,
-      "strikes": 4
+      "strikes": 5
     },
-    "blocked_at": "2027-01-01T01:25:27.656727+00:00",
+    "blocked_at": "2027-01-01T08:55:43.527657+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -34395,9 +34411,9 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2027-01-01T04:25:27.656744+00:00",
+    "retry_after": "2027-01-01T11:55:43.527711+00:00",
     "review_required": true,
-    "strikes": 4,
+    "strikes": 5,
     "last_success_by_school": {
       "johns_creek": "2026-12-31T06:01:31.610350+00:00",
       "north_gwinnett": "2026-12-31T05:32:45.077567+00:00",
