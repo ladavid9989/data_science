@@ -34344,6 +34344,14 @@
       "observed_at": "2026-12-31T00:31:22.273801+00:00",
       "quality": "source_complete",
       "rows": 18
+    },
+    {
+      "path": "snapshots/2027-01-01/north_gwinnett-4ef036438cc826f9545223e7c457633b6bfa3e588db308a8c6a4156d8e3d223f.json.gz",
+      "run_id": "4ef036438cc826f9545223e7c457633b6bfa3e588db308a8c6a4156d8e3d223f",
+      "school": "north_gwinnett",
+      "observed_at": "2027-01-01T01:25:27.658616+00:00",
+      "quality": "failed",
+      "rows": 0
     }
   ],
   "collection_status": {
@@ -34352,10 +34360,10 @@
     "school": "north_gwinnett",
     "error": "HTTP 403: source access stopped",
     "version": 1,
-    "checked_at": "2026-12-31T20:15:38.148644+00:00",
-    "last_source_attempt_at": "2026-12-31T20:15:37.714429+00:00",
+    "checked_at": "2027-01-01T01:25:27.732694+00:00",
+    "last_source_attempt_at": "2027-01-01T01:25:27.327499+00:00",
     "last_access_failure": {
-      "blocked_at": "2026-12-31T20:15:38.046532+00:00",
+      "blocked_at": "2027-01-01T01:25:27.656727+00:00",
       "diagnostics": {
         "base_wait_seconds": 10800,
         "http_status": 403,
@@ -34369,11 +34377,11 @@
         "server_wait_seconds": null
       },
       "reason": "HTTP 403: source access stopped",
-      "retry_after": "2026-12-31T23:15:38.046544+00:00",
+      "retry_after": "2027-01-01T04:25:27.656744+00:00",
       "review_required": true,
-      "strikes": 3
+      "strikes": 4
     },
-    "blocked_at": "2026-12-31T20:15:38.046532+00:00",
+    "blocked_at": "2027-01-01T01:25:27.656727+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -34387,9 +34395,9 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2026-12-31T23:15:38.046544+00:00",
+    "retry_after": "2027-01-01T04:25:27.656744+00:00",
     "review_required": true,
-    "strikes": 3,
+    "strikes": 4,
     "last_success_by_school": {
       "johns_creek": "2026-12-31T06:01:31.610350+00:00",
       "north_gwinnett": "2026-12-31T05:32:45.077567+00:00",
