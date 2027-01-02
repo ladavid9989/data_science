@@ -4,10 +4,10 @@
   "school": "north_gwinnett",
   "error": "HTTP 403: source access stopped",
   "version": 1,
-  "checked_at": "2027-01-01T22:54:17.077884+00:00",
-  "last_source_attempt_at": "2027-01-01T22:54:16.491282+00:00",
+  "checked_at": "2027-01-02T03:29:07.330581+00:00",
+  "last_source_attempt_at": "2027-01-02T03:29:06.971642+00:00",
   "last_access_failure": {
-    "blocked_at": "2027-01-01T22:54:16.967682+00:00",
+    "blocked_at": "2027-01-02T03:29:07.244944+00:00",
     "diagnostics": {
       "base_wait_seconds": 10800,
       "http_status": 403,
@@ -21,11 +21,11 @@
       "server_wait_seconds": null
     },
     "reason": "HTTP 403: source access stopped",
-    "retry_after": "2027-01-02T01:54:16.967694+00:00",
+    "retry_after": "2027-01-02T06:29:07.244952+00:00",
     "review_required": true,
-    "strikes": 7
+    "strikes": 8
   },
-  "blocked_at": "2027-01-01T22:54:16.967682+00:00",
+  "blocked_at": "2027-01-02T03:29:07.244944+00:00",
   "diagnostics": {
     "base_wait_seconds": 10800,
     "http_status": 403,
@@ -39,7 +39,7 @@
     "server_wait_seconds": null
   },
   "reason": "HTTP 403: source access stopped",
-  "retry_after": "2027-01-02T01:54:16.967694+00:00",
+  "retry_after": "2027-01-02T06:29:07.244952+00:00",
   "review_required": true,
-  "strikes": 7
+  "strikes": 8
 }
